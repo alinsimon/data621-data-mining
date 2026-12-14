@@ -27,3 +27,20 @@ Thumbs.db
 
 # Personal homework notes
 notes.md
+
+# SWAN project: data never leaves this computer and is never committed.
+# The project lives in final_project/. Its data folder is ignored; the tracked
+# homeworks/*/data folders are not affected. /data/ also covers a data folder
+# made at the repository root by mistake.
+/final_project/data/
+/data/
+*.parquet
+*.dta
+*.sas7bdat
+*.sav
+*.xpt
+# Browser profile left by the first, automated download attempt (holds login cookies)
+/final_project/.browser_profile/
+# Chromium build for Playwright, installed inside the project folder
+/final_project/.playwright-browsers/
+.env

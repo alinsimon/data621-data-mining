@@ -1,0 +1,1304 @@
+concept,visit,variable,label,matched_terms
+hormones,0,E2AVE0,"Estradiol, picograms per milliliter (average, pg/mL)",estradiol
+hormones,0,FSH0,"Follicle-stimulating hormone, milli-international units per milliliter (mIU/mL)",follicle
+hormones,0,T0,"Testosterone, nanograms per deciliter (ng/dL)",testosterone
+hormones,0,FLGCV0,Both estradiol more than 20 picograms per milliliter (pg/mL) and coefficient of,estradiol
+hormones,0,FLGDIF0,1 or both estradiol at least 20 picograms per milliliter (pg/mL) and difference,estradiol
+blood draw timing,0,PREVBLO0,Blood drawn previously,"blood draw, blood drawn"
+blood draw timing,0,BLDRWAT0,Blood draw attempted,blood draw
+blood draw timing,0,BLDDRAW0,Blood drawn,"blood draw, blood drawn"
+blood draw timing,0,CYCDAY0,Day of cycle,day of cycle
+menopause status,0,STATUS0,Menopausal status,menopausal status
+hormone therapy,0,HORMCRE0,Current medications - hormone cream,hormone
+hormone therapy,0,HCRMYS0,Hormone cream used yesterday,hormone
+hormone therapy,0,HORMPIL0,Current medications - hormone pill,hormone
+hormone therapy,0,HORMYS0,Hormone pill taken yesterday,hormone
+hormone therapy,0,ESTRPTC0,Current medications - estrogen patch,estrogen
+hormone therapy,0,ESTRYS0,Estrogen patch used yesterday,estrogen
+hormone therapy,0,PTCHEVE0,Estrogen patch/injection ever taken,estrogen
+hormone therapy,0,PTCHEVM0,Estrogen patch used months,estrogen
+hormone therapy,0,COMBEVE0,Combo estrogen/progestin ever taken,"estrogen, progestin"
+hormone therapy,0,COMBEVM0,Combo estrogen/progestin taken months,"estrogen, progestin"
+hormone therapy,0,HRMDAY0,Hormone measures day,hormone
+hormone therapy,0,FSH0,"Follicle-stimulating hormone, milli-international units per milliliter (mIU/mL)",hormone
+hormone therapy,0,SHBG0,"Sex hormone-binding globulin, nanomolar (nM)",hormone
+hormone therapy,0,TSH0,"Thyroid-stimulating hormone, (uIU/mL)",hormone
+sleep,0,SLEEP0,Current medication - over-the-counter sleep medications,sleep
+sleep,0,SLEPYS0,Over-the-counter sleeps medications taken yesterday,sleep
+sleep,0,RESTLES0,Sleep was restless past week,sleep
+sleep,0,TRBLSLE0,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,0,TYPNIGH0,Typical night's sleep past 2 weeks,sleep
+anxiety,0,NERVOUS0,Current medications - nervous condition,nervous
+anxiety,0,NERVYS0,Nervous condition medications taken yesterday,nervous
+anxiety,0,ANXIOUS0,Anxious/jittery prior to half of periods past year,anxi
+anxiety,0,FEARFUL0,Felt fearful past week,fearful
+anxiety,0,IRRITAB0,Irritability past 2 weeks,irritab
+anxiety,0,NRVOUS0,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,0,HARTRAC0,Heart pounding/racing past 2 weeks,heart pound
+anxiety,0,FEARFULA0,Feeling fearful past 2 weeks,fearful
+depression,0,DEPRESS0,Felt depressed past week,depress
+vasomotor,0,COLDSWE0,Cold sweats past 2 weeks,cold sweat
+vasomotor,0,NITESWE0,Night sweats past 2 weeks,night sweat
+vasomotor,0,HOTFLAS0,Hot flashes past 2 weeks,hot flash
+vasomotor,0,FLASHPH0,Hot flash makes uncomfortable,hot flash
+vasomotor,0,FLASHEB0,Hot flash makes emotionally upset,hot flash
+vasomotor,0,FLASHEM0,Hot flash makes embarrassed,hot flash
+covariates,0,DEGHAPP0,Degree of happiness in relationship,degree
+covariates,0,SMOKERE0,Ever smoked regularly,smok
+covariates,0,STRTSMO0,Age began smoking,smok
+covariates,0,AVCIGDA0,Average cigarettes per day since started smoking,"smok, cigarette"
+covariates,0,SMOKENO0,Do you smoke now,smok
+covariates,0,STOPSMO0,Age stopped smoking,smok
+covariates,0,CIGSNOW0,Average cigarettes per day now,cigarette
+covariates,0,SMOKEYR0,How long smoked current amount of cigarettes per day?,"smok, cigarette"
+covariates,0,HHMEMSM0,Household members who smoke,smok
+covariates,0,HOMEXPD0,Days exposed to smoke in home past week,smok
+covariates,0,HOMEXPH0,Hours exposed to smoke in home past week,smok
+covariates,0,WRKEXPD0,Days exposed to smoke at work past week,smok
+covariates,0,WRKEXPH0,Hours exposed to smoke at work past week,smok
+covariates,0,WRKEXPE0,Exposed to smoke at work - number of people smoking,smok
+covariates,0,TOTEXPH0,Hours exposed to smoke other places past week,smok
+covariates,0,BMI0,Body Mass Index (BMI),"body mass, bmi"
+covariates,0,RACE,Race/ethnicity,"race, ethnic"
+cognition,1,IMPRMEM1,Improve memory,memory
+hormones,1,E2AVE1,"Estradiol (average, pg/mL)",estradiol
+hormones,1,FSH1,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,1,T1,Testosterone (ng/dL),testosterone
+blood draw timing,1,PREVBLO1,Blood drawn previously,"blood draw, blood drawn"
+blood draw timing,1,BLDRWAT1,Blood draw attempted,blood draw
+blood draw timing,1,BLDDRAW1,Blood drawn,"blood draw, blood drawn"
+blood draw timing,1,CYCDAY1,Day of cycle,day of cycle
+menopause status,1,STATUS1,Menopausal status,menopausal status
+hormone therapy,1,ESTROG11,Estrogen pills #1,estrogen
+hormone therapy,1,ESTRTW11,Estrogen pills #1 taken twice per week for last month,estrogen
+hormone therapy,1,ESTROG21,Estrogen pills #2,estrogen
+hormone therapy,1,ESTRTW21,Estrogen pills #2 taken twice per week for last month,estrogen
+hormone therapy,1,ESTRDA11,Estrogen #1 prescription daily or off & on,estrogen
+hormone therapy,1,ESTRDA21,Estrogen #2 prescription daily or off & on,estrogen
+hormone therapy,1,ESTRNJ11,Estrogen injection/patch #1,estrogen
+hormone therapy,1,EINJTW11,Estrogen injection/patch #1 taken twice per week last month,estrogen
+hormone therapy,1,ESTRNJ21,Estrogen injection/patch #2,estrogen
+hormone therapy,1,EINJTW21,Estrogen injection/patch #2 taken twice per week last month,estrogen
+hormone therapy,1,COMBIN11,Comb estrogen/progestin #1,"estrogen, progestin"
+hormone therapy,1,COMBTW11,Combination estrogen/progestin #1 taken twice a week last month,"estrogen, progestin"
+hormone therapy,1,COMBIN21,Comb estrogen/progestin #2,"estrogen, progestin"
+hormone therapy,1,COMBTW21,Combination estrogen/progestin #2 taken twice a week last month,"estrogen, progestin"
+hormone therapy,1,PROGES11,Progestin pills #1,progestin
+hormone therapy,1,PROGTW11,Progestin pills #1 taken twice a week last month,progestin
+hormone therapy,1,PROGES21,Progestin pills #2,progestin
+hormone therapy,1,PROGTW21,Progestin pills #2 taken twice a week last month,progestin
+hormone therapy,1,PROGDA11,Progestin #1 prescription daily or off & on,progestin
+hormone therapy,1,PROGDA21,Progestin #2 prescription daily or off & on,progestin
+hormone therapy,1,HORMOTH1,Take hormones for other reasons,hormone
+hormone therapy,1,DONTKNO1,Don't know/remember why take hormones,hormone
+hormone therapy,1,DNTKNOW1,Don't know why stopped hormones,hormone
+hormone therapy,1,STOPOTH1,Stopped hormones other reason,hormone
+hormone therapy,1,NOREASO1,Stopped hormones no reason given,hormone
+hormone therapy,1,HRMDAY1,Hormone measures day,hormone
+hormone therapy,1,FSH1,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,1,SHBG1,Sex hormone-binding globulin (nM),hormone
+surgery,1,HYSTERE1,Hysterectomy since last visit,hysterectomy
+surgery,1,HYSTDAY1,Day of hysterectomy,hysterectomy
+surgery,1,OOPHORE1,Ovaries removed since last visit,ovaries removed
+surgery,1,ONEOVAR1,One or both ovaries removed,ovaries removed
+sleep,1,SLEEP11,Over-the-counter sleep medication #1,sleep
+sleep,1,SLEPTW11,Over-the-counter sleep medication #1 taken twice per week last month,sleep
+sleep,1,SLEEP21,Over-the-counter sleep medication #2,sleep
+sleep,1,SLEPTW21,Over-the-counter sleep medication #2 taken twice per week last month,sleep
+sleep,1,RESTLES1,Sleep was restless past week,sleep
+sleep,1,TRBLSLE1,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,1,TYPNIGH1,Typical night's sleep past 2 weeks,sleep
+anxiety,1,NERVS11,Nervous condition medication #1,nervous
+anxiety,1,NERVTW11,Nervous condition medication #1 taken twice per week last month,nervous
+anxiety,1,NERVS21,Nervous condition medication #2,nervous
+anxiety,1,NERVTW21,Nervous condition medication #2 taken twice per week last month,nervous
+anxiety,1,FEARFUL1,Felt fearful past week,fearful
+anxiety,1,IRRITAB1,Irritability past 2 weeks,irritab
+anxiety,1,NRVOUS1,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,1,HARTRAC1,Heart pounding/racing past 2 weeks,heart pound
+anxiety,1,FEARFULA1,Feeling fearful past 2 weeks,fearful
+anxiety,1,NERVRES1,I feel nervous and restless,nervous
+depression,1,DEPRESS1,Felt depressed past week,depress
+vasomotor,1,COLDSWE1,Cold sweats past 2 weeks,cold sweat
+vasomotor,1,NITESWE1,Night sweats past 2 weeks,night sweat
+vasomotor,1,HOTFLAS1,Hot flashes past 2 weeks,hot flash
+covariates,1,RACE,Race/ethnicity,"race, ethnic"
+covariates,1,SITESPE1,Primary site of cancer,site
+covariates,1,CONTETH1,Contact w/ primary ethnic group frequency,ethnic
+covariates,1,NGHBRET1,Percent neighborhood same primary ethnicity,ethnic
+covariates,1,ETHNWOR1,Percent workplace same primary ethnicity,ethnic
+covariates,1,CULTRLI1,How much ethnic/cultural background affect daily life,ethnic
+covariates,1,SMOKERE1,Smoked regularly since last visit,smok
+covariates,1,AVCIGDA1,Average cigarettes/day since last visit,cigarette
+covariates,1,HHMEMSM1,Household members who smoke,smok
+covariates,1,HOMEXPD1,Days exposed to smoke in home past week,smok
+covariates,1,HOMEXPH1,Hours exposed to smoke in home past week,smok
+covariates,1,BCRACE1,Because of race,race
+covariates,1,BCETHN1,Because of ethnicity,ethnic
+covariates,1,SMOKER1,Current smoker,smok
+covariates,1,BMI1,Body mass index,body mass
+cognition,2,IMPRMEM2,Improve memory,memory
+hormones,2,E2AVE2,"Estradiol (average, pg/mL)",estradiol
+hormones,2,FSH2,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,2,T2,Testosterone (ng/dL),testosterone
+blood draw timing,2,PREVBLO2,Blood drawn previously,"blood draw, blood drawn"
+blood draw timing,2,BLDRWAT2,Blood draw attempted,blood draw
+blood draw timing,2,BLDDRAW2,Blood drawn,"blood draw, blood drawn"
+blood draw timing,2,CYCDAY2,Day of cycle,day of cycle
+menopause status,2,STATUS2,Menopausal status,menopausal status
+hormone therapy,2,ESTROG12,Estrogen pills number 1,estrogen
+hormone therapy,2,ESTRTW12,Estrogen pills number 1 taken twice per week for last month,estrogen
+hormone therapy,2,ESTROG22,Estrogen pills number 2,estrogen
+hormone therapy,2,ESTRTW22,Estrogen pills number 2 taken twice per week for last month,estrogen
+hormone therapy,2,ESTRDA12,Estrogen number 1 prescription daily or off & on,estrogen
+hormone therapy,2,ESTRDA22,Estrogen number 2 prescription daily or off & on,estrogen
+hormone therapy,2,ESTRNJ12,Estrogen injection/patch number 1,estrogen
+hormone therapy,2,EINJTW12,Estrogen injection/patch number 1 taken twice per week for last month,estrogen
+hormone therapy,2,ESTRNJ22,Estrogen injection/patch number 2,estrogen
+hormone therapy,2,EINJTW22,Estrogen injection/patch number 2 taken twice per week for last month,estrogen
+hormone therapy,2,COMBIN12,Combined estrogen/progestin number 1,"estrogen, progestin"
+hormone therapy,2,COMBTW12,Combined estrogen/progestin number 1 taken twice per week for last month,"estrogen, progestin"
+hormone therapy,2,COMBIN22,Combined estrogen/progestin number 2,"estrogen, progestin"
+hormone therapy,2,COMBTW22,Combined estrogen/progestin number 2 taken twice per week for last month,"estrogen, progestin"
+hormone therapy,2,PROGES12,Progestin pills number 1,progestin
+hormone therapy,2,PROGTW12,Progestin pills number 1 taken twice per week for last month,progestin
+hormone therapy,2,PROGES22,Progestin pills number 2,progestin
+hormone therapy,2,PROGTW22,Progestin pills number 2 taken twice per week for last month,progestin
+hormone therapy,2,PROGDA12,Progestin number 1 prescription daily or off & on,progestin
+hormone therapy,2,PROGDA22,Progestin number 2 prescription daily or off & on,progestin
+hormone therapy,2,HORMOTH2,Take hormones for other reasons,hormone
+hormone therapy,2,DONTKNO2,Don't know/remember why take hormones,hormone
+hormone therapy,2,DNTKNOW2,Don't know why stopped hormones,hormone
+hormone therapy,2,STOPOTH2,Stopped hormones other reason,hormone
+hormone therapy,2,NOREASO2,Stopped hormones no reason given,hormone
+hormone therapy,2,HRMDAY2,Hormone measures day,hormone
+hormone therapy,2,FSH2,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,2,SHBG2,Sex hormone-binding globulin (nM),hormone
+surgery,2,HYSTERE2,Hysterectomy since last visit,hysterectomy
+surgery,2,HYSTDAY2,Day of hysterectomy,hysterectomy
+surgery,2,OOPHORE2,Ovaries removed since last visit,ovaries removed
+surgery,2,ONEOVAR2,One or both ovaries removed,ovaries removed
+sleep,2,SLEEP12,Over-the-counter (OTC) sleep medication number 1,sleep
+sleep,2,SLEPTW12,Over-the-counter (OTC) sleep medication number 1 taken twice per week for last m,sleep
+sleep,2,SLEEP22,Over-the-counter (OTC) sleep medication number 2,sleep
+sleep,2,SLEPTW22,Over-the-counter (OTC) sleep medication number 2 taken twice per week for last m,sleep
+sleep,2,RESTLES2,Sleep was restless past week,sleep
+sleep,2,TRBLSLE2,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,2,TYPNIGH2,Typical night's sleep past 2 weeks,sleep
+anxiety,2,NERVS12,Nervous condition medication number 1,nervous
+anxiety,2,NERVTW12,Nervous condition medication number 1 taken twice per week for last month,nervous
+anxiety,2,NERVS22,Nervous condition medication number 2,nervous
+anxiety,2,NERVTW22,Nervous condition medication number 2 taken twice per week for last month,nervous
+anxiety,2,FEARFUL2,Felt fearful past week,fearful
+anxiety,2,IRRITAB2,Irritability past 2 weeks,irritab
+anxiety,2,NRVOUS2,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,2,HARTRAC2,Heart pounding/racing past 2 weeks,heart pound
+anxiety,2,FEARFULA2,Feeling fearful past 2 weeks,fearful
+depression,2,DEPRESS2,Felt depressed past week,depress
+vasomotor,2,COLDSWE2,Cold sweats past 2 weeks,cold sweat
+vasomotor,2,NITESWE2,Night sweats past 2 weeks,night sweat
+vasomotor,2,HOTFLAS2,Hot flashes past 2 weeks,hot flash
+covariates,2,RACE,Race/ethnicity,"race, ethnic"
+covariates,2,SITESPE2,Primary site of cancer,site
+covariates,2,SMOKERE2,Smoked regularly since last visit,smok
+covariates,2,AVCIGDA2,Average cigarettes per day since last visit,cigarette
+covariates,2,HHMEMSM2,Household members who smoke,smok
+covariates,2,HOMEXPD2,Days exposed to smoke in home past week,smok
+covariates,2,HOMEXPH2,Hours exposed to smoke in home past week,smok
+covariates,2,BCRACE2,Because of race,race
+covariates,2,BCETHN2,Because of ethnicity,ethnic
+covariates,2,BMI2,Body mass index,body mass
+cognition,3,IMPRMEM3,Improve memory,memory
+hormones,3,FSH3,"Follicle-stimulating hormone, milli-international units per milliliter (mIU/mL)",follicle
+hormones,3,T3,"Testosterone, nanograms per deciliter (ng/dL)",testosterone
+hormones,3,E2AVE3,"Estradiol, picograms per milliliter (average, pg/mL)",estradiol
+hormones,3,FLGCV3,Both estradiol more than 20 picograms per milliliter (pg/mL) and coefficient of,estradiol
+hormones,3,FLGDIF3,1 or both estradiol at least 20 picograms per milliliter (pg/mL) and difference,estradiol
+blood draw timing,3,PREVBLO3,Blood drawn previously,"blood draw, blood drawn"
+blood draw timing,3,BLDRWAT3,Blood draw attempted,blood draw
+blood draw timing,3,BLDDRAW3,Blood drawn,"blood draw, blood drawn"
+blood draw timing,3,CYCDAY3,Day of cycle,day of cycle
+menopause status,3,STATUS3,Menopausal status,menopausal status
+hormone therapy,3,ESTROG13,Estrogen pills #1,estrogen
+hormone therapy,3,ESTRTW13,Estrogen pills number 1 taken 2 times per week for last month,estrogen
+hormone therapy,3,ESTROG23,Estrogen pills #2,estrogen
+hormone therapy,3,ESTRTW23,Estrogen pills number 2 taken 2 times per week for last month,estrogen
+hormone therapy,3,ESTRDA13,Estrogen number 1 prescription daily or off and on,estrogen
+hormone therapy,3,ESTRDA23,Estrogen number 2 prescription daily or off and on,estrogen
+hormone therapy,3,ESTRNJ13,Estrogen number 1 injection or patch,estrogen
+hormone therapy,3,EINJTW13,Estrogen injection or patch number 1 taken 2 times per week for last month,estrogen
+hormone therapy,3,ESTRNJ23,Estrogen injection or patch number 2,estrogen
+hormone therapy,3,EINJTW23,Estrogen injection or patch number 2 taken 2 times per week for last month,estrogen
+hormone therapy,3,COMBIN13,Combination estrogen/progestin number 1,"estrogen, progestin"
+hormone therapy,3,COMBTW13,Combination estrogen/progestin number 1 taken 2 times per week for last month,"estrogen, progestin"
+hormone therapy,3,COMBIN23,Combination estrogen/progestin number 2,"estrogen, progestin"
+hormone therapy,3,COMBTW23,Combination estrogen/progestin number 2 taken 2 times per week for last month,"estrogen, progestin"
+hormone therapy,3,PROGES13,Progestin pills #1,progestin
+hormone therapy,3,PROGTW13,Progestin pills number 1 taken 2 times per week for last month,progestin
+hormone therapy,3,PROGES23,Progestin pills #2,progestin
+hormone therapy,3,PROGTW23,Progestin pills number 2 taken 2 times per week for last month,progestin
+hormone therapy,3,PROGDA13,Progestin number 1 prescription daily or off and on,progestin
+hormone therapy,3,PROGDA23,Progestin number 2 prescription daily or off and on,progestin
+hormone therapy,3,HORMOTH3,Take hormones for other reasons,hormone
+hormone therapy,3,DONTKNO3,Don't know/remember why take hormones,hormone
+hormone therapy,3,DNTKNOW3,Don't know why stopped hormones,hormone
+hormone therapy,3,STOPOTH3,Stopped hormones other reason,hormone
+hormone therapy,3,NOREASO3,Stopped hormones no reason given,hormone
+hormone therapy,3,HRMDAY3,Hormone measures day,hormone
+hormone therapy,3,FSH3,"Follicle-stimulating hormone, milli-international units per milliliter (mIU/mL)",hormone
+hormone therapy,3,SHBG3,"Sex hormone-binding globulin, nanomolar (nM)",hormone
+surgery,3,HYSTERE3,Hysterectomy since last visit,hysterectomy
+surgery,3,HYSTDAY3,Day of hysterectomy,hysterectomy
+surgery,3,OOPHORE3,Ovaries removed since last visit,ovaries removed
+surgery,3,ONEOVAR3,One or both ovaries removed,ovaries removed
+sleep,3,SLEEP13,Over-the-counter sleep medication number 1,sleep
+sleep,3,SLEPTW13,Over-the-counter sleep medication number 1 taken 2 times per week last month,sleep
+sleep,3,SLEEP23,Over-the-counter sleep medication number 2,sleep
+sleep,3,SLEPTW23,Over-the-counter sleep medication number 2 taken 2 times per week last month,sleep
+sleep,3,RESTLES3,Sleep was restless past week,sleep
+sleep,3,TRBLSLE3,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,3,TYPNIGH3,Typical night's sleep past 2 weeks,sleep
+sleep,3,NUMMINU3,Number minutes to fall asleep past month,sleep
+sleep,3,HRSSLEE3,Hours sleep per night past month,sleep
+sleep,3,TOOCOLD3,Trouble sleeping - too cold,sleep
+sleep,3,TOOHOT3,Trouble sleeping - too hot,sleep
+sleep,3,BADREAM3,Trouble sleeping - bad dreams,sleep
+sleep,3,HAVPAIN3,Trouble sleeping - have pain,sleep
+sleep,3,TRBSLPE3,Trouble sleeping - other reason,sleep
+sleep,3,OTHTRB3,Trouble sleeping - other specify,sleep
+sleep,3,SLEEPQL3,Sleep quality overall past month,sleep
+sleep,3,MEDICIN3,Medications to help sleep past month,sleep
+anxiety,3,NERVS13,Nervous condition medication number 1,nervous
+anxiety,3,NERVTW13,Nervous condition medication number 1 taken 2 times per week for last month,nervous
+anxiety,3,NERVS23,Nervous condition medication number 2,nervous
+anxiety,3,NERVTW23,Nervous condition medication number 2 taken 2 times per week for last month,nervous
+anxiety,3,FEARFUL3,Felt fearful past week,fearful
+anxiety,3,IRRITAB3,Irritability past 2 weeks,irritab
+anxiety,3,NRVOUS3,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,3,HARTRAC3,Heart pounding/racing past 2 weeks,heart pound
+anxiety,3,FEARFULA3,Feeling fearful past 2 weeks,fearful
+anxiety,3,NERVOUS3,Nervous after sexual experience past 6 months,nervous
+depression,3,DEPRESS3,Felt depressed past week,depress
+vasomotor,3,COLDSWE3,Cold sweats past 2 weeks,cold sweat
+vasomotor,3,NITESWE3,Night sweats past 2 weeks,night sweat
+vasomotor,3,HOTFLAS3,Hot flashes past 2 weeks,hot flash
+covariates,3,RACE,Participant race/ethnicity,"race, ethnic"
+covariates,3,SITESPE3,Primary site of cancer,site
+covariates,3,SMOKERE3,Smoked regularly since last visit,smok
+covariates,3,AVCIGDA3,Average cigarettes per day since last visit,cigarette
+covariates,3,HHMEMSM3,Household members who smoke,smok
+covariates,3,HOMEXPD3,Days exposed to smoke in home past week,smok
+covariates,3,HOMEXPH3,Hours exposed to smoke in home past week,smok
+covariates,3,WRKEXPD3,"Past 7 days, days exposed to smoke - work",smok
+covariates,3,WRKEXPH3,Hours per day at work exposed to smoke,smok
+covariates,3,PEWRKSM3,Number people smoking when exposed to smoke-work,smok
+covariates,3,OTHEXPH3,Total hours exposed to smoke-other places,smok
+covariates,3,BCRACE3,Because of race,race
+covariates,3,BCETHN3,Because of ethnicity,ethnic
+covariates,3,BMI3,Body mass index (BMI),"body mass, bmi"
+cognition,4,IMPRMEM4,Improve memory,memory
+cognition,4,COGDAY4,Cognitive function day,cognitive
+cognition,4,LANGCOG4,Language of cognitive function,cognitive
+cognition,4,IMEDTHR4,East Boston Memory Test Immediate Recall: Three,"east boston, memory, recall"
+cognition,4,IMEDCH14,East Boston Memory Test Immediate Recall: Children (1),"east boston, memory, recall"
+cognition,4,IMEDHOU4,East Boston Memory Test Immediate Recall: House,"east boston, memory, recall"
+cognition,4,IMEDFIR4,East Boston Memory Test Immediate Recall: On fire,"east boston, memory, recall"
+cognition,4,IMEDFMN4,East Boston Memory Test Immediate Recall: Fireman,"east boston, memory, recall"
+cognition,4,IMEDCLM4,East Boston Memory Test Immediate Recall: Climb in,"east boston, memory, recall"
+cognition,4,IMEDCH24,East Boston Memory Test Immediate Recall: Children (2),"east boston, memory, recall"
+cognition,4,IMEDRES4,East Boston Memory Test Immediate Recall: Rescued,"east boston, memory, recall"
+cognition,4,IMEDMIN4,East Boston Memory Test Immediate Recall: Minor,"east boston, memory, recall"
+cognition,4,IMEDINJ4,East Boston Memory Test Immediate Recall: Injuries,"east boston, memory, recall"
+cognition,4,IMEDEVR4,East Boston Memory Test Immediate Recall: Everyone,"east boston, memory, recall"
+cognition,4,IMEDWEL4,East Boston Memory Test Immediate Recall: Well,"east boston, memory, recall"
+cognition,4,TOTIDE14,East Boston Memory Test Immediate Recall: Total ideas,"east boston, memory, recall"
+cognition,4,SDMTSTA4,Symbol Digit Modalities Test: Administration status,symbol digit
+cognition,4,SDMTSPE4,Symbol Digit Modalities Test: Specific reason not administered,symbol digit
+cognition,4,SDMTADM4,Symbol Digit Modalities Test: Number of test administrations,symbol digit
+cognition,4,SDMTPRA4,Symbol Digit Modalities Test: Number of practice items correct,symbol digit
+cognition,4,SDMTATM4,Symbol Digit Modalities Test: Number of test items attempted,symbol digit
+cognition,4,SDMTCOR4,Symbol Digit Modalities Test: Number of test items correct,symbol digit
+cognition,4,DLAYTHR4,East Boston Memory Test Delayed Recall: Three,"east boston, memory, recall"
+cognition,4,DLAYCH14,East Boston Memory Test Delayed Recall: Children (1),"east boston, memory, recall"
+cognition,4,DLAYHOU4,East Boston Memory Test Delayed Recall: House,"east boston, memory, recall"
+cognition,4,DLAYFIR4,East Boston Memory Test Delayed Recall: On fire,"east boston, memory, recall"
+cognition,4,DLAYFMN4,East Boston Memory Test Delayed Recall: Fireman,"east boston, memory, recall"
+cognition,4,DLAYCLM4,East Boston Memory Test Delayed Recall: Climb in,"east boston, memory, recall"
+cognition,4,DLAYCH24,East Boston Memory Test Delayed Recall: Children (2),"east boston, memory, recall"
+cognition,4,DLAYRES4,East Boston Memory Test Delayed Recall: Rescued,"east boston, memory, recall"
+cognition,4,DLAYMIN4,East Boston Memory Test Delayed Recall: Minor,"east boston, memory, recall"
+cognition,4,DLAYINJ4,East Boston Memory Test Delayed Recall: Injuries,"east boston, memory, recall"
+cognition,4,DLAYEVR4,East Boston Memory Test Delayed Recall: Everyone,"east boston, memory, recall"
+cognition,4,DLAYWEL4,East Boston Memory Test Delayed Recall: Well,"east boston, memory, recall"
+cognition,4,TOTIDE24,East Boston Memory Test Delayed Recall: Total ideas,"east boston, memory, recall"
+cognition,4,FLGCOGV4,Cognitive function test completed after V4 cutoff (01/31/2002),cognitive
+hormones,4,E2AVE4,"Estradiol (average, pg/mL)",estradiol
+hormones,4,FSH4,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,4,T4,Testosterone (ng/dL),testosterone
+blood draw timing,4,PREVBLO4,Blood drawn previously,"blood draw, blood drawn"
+blood draw timing,4,BLDRWAT4,Blood draw attempted,blood draw
+blood draw timing,4,BLDDRAW4,Blood drawn,"blood draw, blood drawn"
+blood draw timing,4,CYCDAY4,Day of cycle,day of cycle
+menopause status,4,STATUS4,Menopausal status,menopausal status
+hormone therapy,4,ESTROG14,Estrogen pills number 1,estrogen
+hormone therapy,4,ESTRTW14,Estrogen pills number 1 taken twice per week for last month,estrogen
+hormone therapy,4,ESTROG24,Estrogen pills number 2,estrogen
+hormone therapy,4,ESTRTW24,Estrogen pills number 2 taken twice per week for last month,estrogen
+hormone therapy,4,ESTRDA14,Estrogen number 1 prescription daily or off & on,estrogen
+hormone therapy,4,ESTRDA24,Estrogen number 2 prescription daily or off & on,estrogen
+hormone therapy,4,ESTRNJ14,Estrogen injection/patch number 1,estrogen
+hormone therapy,4,EINJTW14,Estrogen injection/patch number 1 taken twice per week for last month,estrogen
+hormone therapy,4,ESTRNJ24,Estrogen injection/patch number 2,estrogen
+hormone therapy,4,EINJTW24,Estrogen injection/patch number 2 taken twice per week for last month,estrogen
+hormone therapy,4,COMBIN14,Combination estrogen/progestin number 1,"estrogen, progestin"
+hormone therapy,4,COMBTW14,Combination estrogen/progestin number 1 taken twice per week for last month,"estrogen, progestin"
+hormone therapy,4,COMBIN24,Combination estrogen/progestin number 2,"estrogen, progestin"
+hormone therapy,4,COMBTW24,Combination estrogen/progestin number 2 taken twice per week for last month,"estrogen, progestin"
+hormone therapy,4,PROGES14,Progestin pills number 1,progestin
+hormone therapy,4,PROGTW14,Progestin pills number 1 taken twice per week for last month,progestin
+hormone therapy,4,PROGES24,Progestin pills number 2,progestin
+hormone therapy,4,PROGTW24,Progestin pills number 2 taken twice per week for last month,progestin
+hormone therapy,4,PROGDA14,Progestin number 1 prescription daily or off & on,progestin
+hormone therapy,4,PROGDA24,Progestin number 2 prescription daily or off & on,progestin
+hormone therapy,4,ESTLSTV4,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,4,HORMOTH4,Take hormones for other reasons,hormone
+hormone therapy,4,DONTKNO4,Don't know/remember why take hormones,hormone
+hormone therapy,4,DNTKNOW4,Don't know why stopped hormones,hormone
+hormone therapy,4,STOPOTH4,Stopped hormones other reason,hormone
+hormone therapy,4,NOREASO4,Stopped hormones no reason given,hormone
+hormone therapy,4,HRMDAY4,Hormone measures day,hormone
+hormone therapy,4,FSH4,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,4,SHBG4,Sex hormone-binding globulin (nM),hormone
+hormone therapy,4,TSH4,Thyroid-stimulating hormone (uIU/mL),hormone
+surgery,4,HYSTERE4,Hysterectomy since last visit,hysterectomy
+surgery,4,HYSTDAY4,Day of hysterectomy,hysterectomy
+surgery,4,OOPHORE4,Ovaries removed since last visit,ovaries removed
+surgery,4,ONEOVAR4,One or both ovaries removed,ovaries removed
+sleep,4,SLEEP14,Over-the-counter (OTC) Sleep medication number 1,sleep
+sleep,4,SLEPTW14,Over-the-counter (OTC) Sleep medication number 1 taken twice per week for last m,sleep
+sleep,4,SLEEP24,Over-the-counter (OTC) Sleep medication number 2,sleep
+sleep,4,SLEPTW24,Over-the-counter (OTC) Sleep medication number 2 taken twice per week for last m,sleep
+sleep,4,RESTLES4,Sleep was restless past week,sleep
+sleep,4,TRBLSLE4,Trouble falling asleep past two weeks,"sleep, falling asleep"
+sleep,4,NUMMINU4,Number of minutes to fall asleep past month,sleep
+sleep,4,HRSSLEE4,Hours sleep/night past month,sleep
+sleep,4,NO30SLE4,Trouble sleeping - not asleep in 30 minutes,sleep
+sleep,4,WAKEMID4,Trouble sleeping - wake in middle,sleep
+sleep,4,USEBATH4,Trouble sleeping - use bathroom,sleep
+sleep,4,CANTBRT4,Trouble sleeping - cannot breath,sleep
+sleep,4,SNORE4,Trouble sleeping - snore/cough,sleep
+sleep,4,TOOCOLD4,Trouble sleeping - too cold,sleep
+sleep,4,TOOHOT4,Trouble sleeping - too hot,sleep
+sleep,4,BADREAM4,Trouble sleeping - bad dreams,sleep
+sleep,4,HAVPAIN4,Trouble sleeping - have pain,sleep
+sleep,4,TRBSLEP4,Trouble sleeping - other reason,sleep
+sleep,4,OTHTRB4,Trouble sleeping - other specify,sleep
+sleep,4,SLEEPQL4,Sleep quality overall past month,sleep
+sleep,4,MEDICIN4,Medications to help sleep past month,sleep
+anxiety,4,NERVS14,Nervous condition medication number 1,nervous
+anxiety,4,NERVTW14,Nervous condition medication number 1 taken twice per week for last month,nervous
+anxiety,4,NERVS24,Nervous condition medication number 2,nervous
+anxiety,4,NERVTW24,Nervous condition medication number 2 taken twice per week for last month,nervous
+anxiety,4,FEARFUL4,Felt fearful past week,fearful
+anxiety,4,IRRITAB4,Irritability past two weeks,irritab
+anxiety,4,NRVOUS4,Tense/nervous past two weeks,"nervous, tense"
+anxiety,4,HARTRAC4,Heart pounding/racing past two weeks,heart pound
+anxiety,4,FEARFULA4,Feeling fearful past two weeks,fearful
+anxiety,4,RESTLESA4,Nervous/restless,nervous
+depression,4,DEPRESS4,Felt depressed past week,depress
+depression,4,MENODEP4,Became/expect menopause depression,depress
+vasomotor,4,COLDSWE4,Cold sweats past two weeks,cold sweat
+vasomotor,4,NITESWE4,Night sweats past two weeks,night sweat
+vasomotor,4,HOTFLAS4,Hot flashes past two weeks,hot flash
+covariates,4,RACE,Race/Ethnicity,"race, ethnic"
+covariates,4,SITESPE4,Primary site of cancer,site
+covariates,4,PROFDEG4,Professional degree of health care provider,degree
+covariates,4,SPECIFY4,Professional degree - other specify,degree
+covariates,4,SMOKERE4,Smoked regularly since last visit,smok
+covariates,4,AVCIGDA4,Average cigarettes/day since last visit,cigarette
+covariates,4,BMI4,Body Mass Index,body mass
+cognition,5,IMPRMEM5,Improve memory,memory
+hormones,5,FSH5,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,5,T5,Testosterone (ng/dL),testosterone
+hormones,5,E2AVE5,"Estradiol (average, pg/mL)",estradiol
+blood draw timing,5,PREVBLO5,Blood Drawn Previously,"blood draw, blood drawn"
+blood draw timing,5,BLDRWAT5,Blood Draw Attempted,blood draw
+blood draw timing,5,BLDDRAW5,Blood Drawn,"blood draw, blood drawn"
+blood draw timing,5,CYCDAY5,Day of cycle,day of cycle
+menopause status,5,STATUS5,Menopausal Status,menopausal status
+hormone therapy,5,ESTROG15,Estrogen pills #1,estrogen
+hormone therapy,5,ESTRTW15,Estrogen pills #1 taken 2x/wk for last mo,estrogen
+hormone therapy,5,ESTROG25,Estrogen pills #2,estrogen
+hormone therapy,5,ESTRTW25,Estrogen pills #2 taken 2x/wk for last mo,estrogen
+hormone therapy,5,ESTRNJ15,Estrogen inj/patch #1,estrogen
+hormone therapy,5,EINJTW15,Estrogen inj/patch #1 taken 2x/wk last mo,estrogen
+hormone therapy,5,ESTRNJ25,Estrogen inj/patch #2,estrogen
+hormone therapy,5,EINJTW25,Estrogen inj/patch #2 taken 2x/wk last mo,estrogen
+hormone therapy,5,COMBIN15,Comb estrogen/progestin #1,"estrogen, progestin"
+hormone therapy,5,COMBTW15,Comb estrogen/progestin #1 taken 2x/wk last mo,"estrogen, progestin"
+hormone therapy,5,COMBIN25,Comb estrogen/progestin #2,"estrogen, progestin"
+hormone therapy,5,COMBTW25,Comb estrogen/progestin #2 taken 2x/wk last mo,"estrogen, progestin"
+hormone therapy,5,PROGES15,Progestin pills #1,progestin
+hormone therapy,5,PROGTW15,Progestin pills #1 taken 2x/wk last mo,progestin
+hormone therapy,5,PROGES25,Progestin pills #2,progestin
+hormone therapy,5,PROGTW25,Progestin pills #2 taken 2x/wk last mo,progestin
+hormone therapy,5,ESTLSTV5,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,5,HORMOTH5,Take hormones for other reasons,hormone
+hormone therapy,5,DONTKNO5,Don't know/rem why take hormones,hormone
+hormone therapy,5,HORMDAY5,Last Took Hormones Day,hormone
+hormone therapy,5,DNTKNOW5,Don't know why stopped hormones,hormone
+hormone therapy,5,STOPOTH5,Stopped hormones other reason,hormone
+hormone therapy,5,NOREASO5,Stopped hormones no reason given,hormone
+hormone therapy,5,HRMDAY5,Hormone measures Day,hormone
+hormone therapy,5,FSH5,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,5,SHBG5,Sex hormone-binding globulin (nM),hormone
+surgery,5,HYSTERE5,Hysterectomy since last visit,hysterectomy
+surgery,5,HYSTDAY5,Day of hysterectomy,hysterectomy
+surgery,5,OOPHORE5,Ovaries removed since last visit,ovaries removed
+surgery,5,ONEOVAR5,One or both ovaries removed,ovaries removed
+sleep,5,SLEEP15,OTC Sleep med #1,sleep
+sleep,5,SLEPTW15,OTC Sleep med #1 taken 2x/wk last mo,sleep
+sleep,5,SLEEP25,OTC Sleep med #2,sleep
+sleep,5,SLEPTW25,OTC Sleep med #2 taken 2x/wk last mo,sleep
+sleep,5,RESTLES5,Sleep was restless past week,sleep
+sleep,5,TRBLSLE5,Trouble falling asleep past 2 wks,"sleep, falling asleep"
+sleep,5,SLEEPQL5,Overall sleep quality past mo,sleep
+anxiety,5,NERVS15,Nervous cond med #1,nervous
+anxiety,5,NERVTW15,Nervous cond med #1 taken 2x/wk last mo,nervous
+anxiety,5,NERVS25,Nervous cond med #2,nervous
+anxiety,5,NERVTW25,Nervous cond med #2 taken 2x/wk last mo,nervous
+anxiety,5,FEARFUL5,Felt fearful past week,fearful
+anxiety,5,IRRITAB5,Irritability past 2 wks,irritab
+anxiety,5,NRVOUS5,Tense/nervous past 2 wks,"nervous, tense"
+anxiety,5,HARTRAC5,Heart pounding/racing past 2 wks,heart pound
+anxiety,5,FEARFULA5,Feeling fearful past 2 wks,fearful
+depression,5,DEPRESS5,Felt depressed past week,depress
+vasomotor,5,COLDSWE5,Cold sweats past 2 wks,cold sweat
+vasomotor,5,NITESWE5,Night sweats past 2 wks,night sweat
+vasomotor,5,HOTFLAS5,Hot flashes past 2 wks,hot flash
+covariates,5,SITESPE5,Primary site of cancer,site
+covariates,5,PROFDEG5,Professional degree of HCP,degree
+covariates,5,SPECIFY5,Professional degree - other specify,degree
+covariates,5,SMOKERE5,Smoked regularly since last visit,smok
+covariates,5,AVCIGDA5,Avg cigarettes/day since last visit,cigarette
+covariates,5,BMI5,Body Mass Index,body mass
+covariates,5,RACE,Race/Ethnicity,"race, ethnic"
+cognition,6,IMPRMEM6,Improve memory,memory
+cognition,6,ACUPMEM6,Acupuncture - improve memory,memory
+cognition,6,BCOHMEM6,Black cohosh - improve memory,memory
+cognition,6,DHEAMEM6,DHEA - improve memory,memory
+cognition,6,DQUAMEM6,Dong Quai - improve memory,memory
+cognition,6,DIETMEM6,Nutritious diet - improve memory,memory
+cognition,6,HEALMEM6,Energy healing - improve memory,memory
+cognition,6,EXERMEM6,Exercise - improve memory,memory
+cognition,6,FLAXMEM6,Flaxseed - improve memory,memory
+cognition,6,GINKMEM6,Ginkgo Biloba - improve memory,memory
+cognition,6,GINSMEM6,Ginseng - improve memory,memory
+cognition,6,GLUSMEM6,Glucosamine - improve memory,memory
+cognition,6,MYAMMEM6,Mexican yam - improve memory,memory
+cognition,6,MSMMEM6,MSM - improve memory,memory
+cognition,6,PRAYMEM6,Prayer - improve memory,memory
+cognition,6,SAMEMEM6,SAM-E - improve memory,memory
+cognition,6,SELFMEM6,Self-help group - improve memory,memory
+cognition,6,SOYMEM6,Soy supplement - improve memory,memory
+cognition,6,WORTMEM6,St. John's wort - improve memory,memory
+cognition,6,TAIMEM6,Tai Chi - improve memory,memory
+cognition,6,WVITMEM6,Women's vitamins - improve memory,memory
+cognition,6,YOGAMEM6,Yoga - improve memory,memory
+cognition,6,OTHMEM6,Other - improve memory,memory
+cognition,6,COGDAY6,Cognitive function day,cognitive
+cognition,6,LANGCOG6,Language of cognitive function,cognitive
+cognition,6,IMEDTHR6,East Boston Memory Test (EBMT) Immediate Recall: Three,"east boston, memory, recall"
+cognition,6,IMEDCH16,East Boston Memory Test (EBMT) Immediate Recall: Children (1),"east boston, memory, recall"
+cognition,6,IMEDHOU6,East Boston Memory Test (EBMT) Immediate Recall: House,"east boston, memory, recall"
+cognition,6,IMEDFIR6,East Boston Memory Test (EBMT) Immediate Recall: On Fire,"east boston, memory, recall"
+cognition,6,IMEDFMN6,East Boston Memory Test (EBMT) Immediate Recall: Fireman,"east boston, memory, recall"
+cognition,6,IMEDCLM6,East Boston Memory Test (EBMT) Immediate Recall: Climb In,"east boston, memory, recall"
+cognition,6,IMEDCH26,East Boston Memory Test (EBMT) Immediate Recall: Children (2),"east boston, memory, recall"
+cognition,6,IMEDRES6,East Boston Memory Test (EBMT) Immediate Recall: Rescued,"east boston, memory, recall"
+cognition,6,IMEDMIN6,East Boston Memory Test (EBMT) Immediate Recall: Minor,"east boston, memory, recall"
+cognition,6,IMEDINJ6,East Boston Memory Test (EBMT) Immediate Recall: Injuries,"east boston, memory, recall"
+cognition,6,IMEDEVR6,East Boston Memory Test (EBMT) Immediate Recall: Everyone,"east boston, memory, recall"
+cognition,6,IMEDWEL6,East Boston Memory Test (EBMT) Immediate Recall: Well,"east boston, memory, recall"
+cognition,6,TOTIDE16,East Boston Memory Test (EBMT) Immediate Recall: Total Ideas,"east boston, memory, recall"
+cognition,6,SDMTSTA6,Symbol Digit Modalities Test (SDMT): Administration Status,symbol digit
+cognition,6,SDMTADM6,Symbol Digit Modalities Test (SDMT): Number of Test Administrations,symbol digit
+cognition,6,SDMTPRA6,Symbol Digit Modalities Test (SDMT): Number of Practice Items Correct,symbol digit
+cognition,6,SDMTATM6,Symbol Digit Modalities Test (SDMT): Number of Test Items Attempted,symbol digit
+cognition,6,SDMTCOR6,Symbol Digit Modalities Test (SDMT): Number of Test Items Correct,symbol digit
+cognition,6,DLAYTHR6,East Boston Memory Test (EBMT) Delayed Recall: Three,"east boston, memory, recall"
+cognition,6,DLAYCH16,East Boston Memory Test (EBMT) Delayed Recall: Children (1),"east boston, memory, recall"
+cognition,6,DLAYHOU6,East Boston Memory Test (EBMT) Delayed Recall: House,"east boston, memory, recall"
+cognition,6,DLAYFIR6,East Boston Memory Test (EBMT) Delayed Recall: On Fire,"east boston, memory, recall"
+cognition,6,DLAYFMN6,East Boston Memory Test (EBMT) Delayed Recall: Fireman,"east boston, memory, recall"
+cognition,6,DLAYCLM6,East Boston Memory Test (EBMT) Delayed Recall: Climb In,"east boston, memory, recall"
+cognition,6,DLAYCH26,East Boston Memory Test (EBMT) Delayed Recall: Children (2),"east boston, memory, recall"
+cognition,6,DLAYRES6,East Boston Memory Test (EBMT) Delayed Recall: Rescued,"east boston, memory, recall"
+cognition,6,DLAYMIN6,East Boston Memory Test (EBMT) Delayed Recall: Minor,"east boston, memory, recall"
+cognition,6,DLAYINJ6,East Boston Memory Test (EBMT) Delayed Recall: Injuries,"east boston, memory, recall"
+cognition,6,DLAYEVR6,East Boston Memory Test (EBMT) Delayed Recall: Everyone,"east boston, memory, recall"
+cognition,6,DLAYWEL6,East Boston Memory Test (EBMT) Delayed Recall: Well,"east boston, memory, recall"
+cognition,6,TOTIDE26,East Boston Memory Test (EBMT) Delayed Recall: Total Ideas,"east boston, memory, recall"
+hormones,6,FSH6,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,6,T6,Testosterone (ng/dL),testosterone
+hormones,6,E2AVE6,"Estradiol (average, pg/mL)",estradiol
+hormones,6,FLGCV6,Both Estradiol(E2) results >20 pg/mL & coefficient of variation(CV) >15 percent,estradiol
+hormones,6,FLGDIF6,1 or both Estradiol(E2) results <=20 pg/mL & difference between them is >10 pg/m,estradiol
+blood draw timing,6,PREVBLO6,Blood Drawn Previously,"blood draw, blood drawn"
+blood draw timing,6,BLDRWAT6,Blood draw attempted,blood draw
+blood draw timing,6,BLDDRAW6,Blood drawn,"blood draw, blood drawn"
+blood draw timing,6,CYCDAY6,Day of cycle,day of cycle
+menopause status,6,STATUS6,Menopausal status,menopausal status
+hormone therapy,6,ESTROG16,Estrogen pills #1,estrogen
+hormone therapy,6,ESTRTW16,Estrogen pills #1 taken two times/week for the last month,estrogen
+hormone therapy,6,ESTROG26,Estrogen pills #2,estrogen
+hormone therapy,6,ESTRTW26,Estrogen pills #2 taken two times/week for the last month,estrogen
+hormone therapy,6,ESTRDA16,Estrogen #1 prescription daily or off & on,estrogen
+hormone therapy,6,ESTRDA26,Estrogen #2 prescription daily or off & on,estrogen
+hormone therapy,6,ESTRNJ16,Estrogen injection/patch #1,estrogen
+hormone therapy,6,EINJTW16,Estrogen injection/patch #1 taken two times/week for the last month,estrogen
+hormone therapy,6,ESTRNJ26,Estrogen injection/patch #2,estrogen
+hormone therapy,6,EINJTW26,Estrogen injection/patch #2 taken two times/week for the last month,estrogen
+hormone therapy,6,COMBIN16,Combination estrogen/progestin #1,"estrogen, progestin"
+hormone therapy,6,COMBTW16,Combination estrogen/progestin #1 taken two times/week for the last month,"estrogen, progestin"
+hormone therapy,6,COMBIN26,Combination estrogen/progestin #2,"estrogen, progestin"
+hormone therapy,6,COMBTW26,Combination estrogen/progestin #2 taken two times/week for the last month,"estrogen, progestin"
+hormone therapy,6,PROGES16,Progestin pills #1,progestin
+hormone therapy,6,PROGTW16,Progestin pills #1 taken two times/week for the last month,progestin
+hormone therapy,6,PROGES26,Progestin pills #2,progestin
+hormone therapy,6,PROGTW26,Progestin pills #2 taken two times/week for the last month,progestin
+hormone therapy,6,PROGDA16,Progestin #1 prescription daily or off & on,progestin
+hormone therapy,6,PROGDA26,Progestin #2 prescription daily or off & on,progestin
+hormone therapy,6,ESTLSTV6,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,6,HORMOTH6,Take hormones for other reasons,hormone
+hormone therapy,6,DONTKNO6,Don't know/remember why take hormones,hormone
+hormone therapy,6,HORMDAY6,Last took hormones day,hormone
+hormone therapy,6,DNTKNOW6,Don't know why stopped hormones,hormone
+hormone therapy,6,STOPOTH6,Stopped hormones other reason,hormone
+hormone therapy,6,NOREASO6,Stopped hormones no reason given,hormone
+hormone therapy,6,SOYYSNO6,Soy protein/phytoestrogen powders/pills,estrogen
+hormone therapy,6,HRMDAY6,Hormone measures day,hormone
+hormone therapy,6,FSH6,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,6,SHBG6,Sex hormone-binding globulin (nM),hormone
+surgery,6,HYSTERE6,Hysterectomy since last visit,hysterectomy
+surgery,6,HYSTDAY6,Day of hysterectomy,hysterectomy
+surgery,6,OOPHORE6,Ovaries removed since last visit,ovaries removed
+surgery,6,ONEOVAR6,One or both ovaries removed,ovaries removed
+sleep,6,SLEEP16,Over-the-counter (OTC) sleep medication #1,sleep
+sleep,6,SLEPTW16,Over-the-counter (OTC) sleep medication #1 taken two times/week last month,sleep
+sleep,6,SLEEP26,Over-the-counter (OTC) sleep medication #2,sleep
+sleep,6,SLEPTW26,Over-the-counter (OTC) sleep medication #2 taken two times/week last month,sleep
+sleep,6,RESTLES6,Sleep was restless past week,sleep
+sleep,6,TRBLSLE6,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,6,SLEEPQL6,Sleep quality overall past month,sleep
+anxiety,6,NERVS16,Nervous condition medication #1,nervous
+anxiety,6,NERVTW16,Nervous condition medication #1 taken two times/week last month,nervous
+anxiety,6,NERVS26,Nervous condition medication #2,nervous
+anxiety,6,NERVTW26,Nervous condition medication #2 taken two times/week last month,nervous
+anxiety,6,FEARFUL6,Felt fearful past week,fearful
+anxiety,6,SEPANX6,How much stress/anxiety because of 9/11,anxi
+anxiety,6,NERV4WK6,Very nervous last month,nervous
+anxiety,6,IRRITAB6,Irritability past 2 weeks,irritab
+anxiety,6,NRVOUS6,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,6,HARTRAC6,Heart pounding/racing past 2 weeks,heart pound
+anxiety,6,FEARFULA6,Feeling fearful past 2 weeks,fearful
+anxiety,6,IRRIPAN6,Irritable this week,irritab
+anxiety,6,NERVPAN6,Nervous this week,nervous
+depression,6,DEPRESS6,Felt depressed past week,depress
+vasomotor,6,COLDSWE6,Cold sweats past 2 weeks,cold sweat
+vasomotor,6,NITESWE6,Night sweats past 2 weeks,night sweat
+vasomotor,6,HOTFLAS6,Hot flashes past 2 weeks,hot flash
+covariates,6,RACE,Race/Ethnicity,"race, ethnic"
+covariates,6,SITESPE6,Primary site of cancer,site
+covariates,6,PROFDEG6,Professional degree of health care provider (HCP),degree
+covariates,6,SPECIFY6,Professional degree - other specify,degree
+covariates,6,SMOKERE6,Smoked regularly since last visit,smok
+covariates,6,AVCIGDA6,Average cigarettes/day since last visit,cigarette
+covariates,6,HOW_HAR6,How hard to pay for basics,"pay for, basics"
+covariates,6,FINAN1Y6,Compare finances now to 1 year ago,financ
+covariates,6,FINAN2Y6,Compare finances now to 2 years ago,financ
+covariates,6,FINAN3Y6,Compare finances now to 3 years ago,financ
+covariates,6,BMI6,Body Mass Index (BMI),"body mass, bmi"
+cognition,7,IMPRMEM7,Improve memory,memory
+cognition,7,ACUPMEM7,Acupuncture - improve memory,memory
+cognition,7,BCOHMEM7,Black cohosh - improve memory,memory
+cognition,7,DQUAMEM7,Dong Quai - improve memory,memory
+cognition,7,DIETMEM7,Nutritious diet - improve memory,memory
+cognition,7,EXERMEM7,Exercise - improve memory,memory
+cognition,7,FLAXMEM7,Flaxseed - improve memory,memory
+cognition,7,GINKMEM7,Ginkgo Biloba - improve memory,memory
+cognition,7,GINSMEM7,Ginseng - improve memory,memory
+cognition,7,GLUSMEM7,Glucosamine - improve memory,memory
+cognition,7,MYAMMEM7,Mexican yam - improve memory,memory
+cognition,7,PRAYMEM7,Prayer - improve memory,memory
+cognition,7,SELFMEM7,Self-help group - improve memory,memory
+cognition,7,SOYMEM7,Soy supplement - improve memory,memory
+cognition,7,WORTMEM7,St. John's wort - improve memory,memory
+cognition,7,WVITMEM7,Women's vitamins - improve memory,memory
+cognition,7,YOGAMEM7,Yoga - improve memory,memory
+cognition,7,BOTAMEM7,Botanica - improve memory,memory
+cognition,7,HTEAMEM7,Herbal tea - improve memory,memory
+cognition,7,OTHMEM7,Other - improve memory,memory
+cognition,7,OT2MEM7,Other 2 - improve memory,memory
+cognition,7,OT3MEM7,Other 3 - improve memory,memory
+cognition,7,COGDAY7,Cognitive function day,cognitive
+cognition,7,LANGCOG7,Language of cognitive function,cognitive
+cognition,7,IMEDTHR7,East Boston Memory Test (EBMT) Immediate Recall: Three,"east boston, memory, recall"
+cognition,7,IMEDCH17,East Boston Memory Test (EBMT) Immediate Recall: Children (1),"east boston, memory, recall"
+cognition,7,IMEDHOU7,East Boston Memory Test (EBMT) Immediate Recall: House,"east boston, memory, recall"
+cognition,7,IMEDFIR7,East Boston Memory Test (EBMT) Immediate Recall: On Fire,"east boston, memory, recall"
+cognition,7,IMEDFMN7,East Boston Memory Test (EBMT) Immediate Recall: Fireman,"east boston, memory, recall"
+cognition,7,IMEDCLM7,East Boston Memory Test (EBMT) Immediate Recall: Climb In,"east boston, memory, recall"
+cognition,7,IMEDCH27,East Boston Memory Test (EBMT) Immediate Recall: Children (2),"east boston, memory, recall"
+cognition,7,IMEDRES7,East Boston Memory Test (EBMT) Immediate Recall: Rescued,"east boston, memory, recall"
+cognition,7,IMEDMIN7,East Boston Memory Test (EBMT) Immediate Recall: Minor,"east boston, memory, recall"
+cognition,7,IMEDINJ7,East Boston Memory Test (EBMT) Immediate Recall: Injuries,"east boston, memory, recall"
+cognition,7,IMEDEVR7,East Boston Memory Test (EBMT) Immediate Recall: Everyone,"east boston, memory, recall"
+cognition,7,IMEDWEL7,East Boston Memory Test (EBMT) Immediate Recall: Well,"east boston, memory, recall"
+cognition,7,TOTIDE17,East Boston Memory Test (EBMT) Immediate Recall: Total Ideas,"east boston, memory, recall"
+cognition,7,SDMTSTA7,Symbol Digit Modalities Test (SDMT): Administration Status,symbol digit
+cognition,7,SDMTADM7,Symbol Digit Modalities Test (SDMT): Number of Test Administrations,symbol digit
+cognition,7,SDMTPRA7,Symbol Digit Modalities Test (SDMT): Number of Practice Items Correct,symbol digit
+cognition,7,SDMTATM7,Symbol Digit Modalities Test (SDMT): Number of Test Items Attempted,symbol digit
+cognition,7,SDMTCOR7,Symbol Digit Modalities Test (SDMT): Number of Test Items Correct,symbol digit
+cognition,7,DLAYTHR7,East Boston Memory Test (EBMT) Delayed Recall: Three,"east boston, memory, recall"
+cognition,7,DLAYCH17,East Boston Memory Test (EBMT) Delayed Recall: Children (1),"east boston, memory, recall"
+cognition,7,DLAYHOU7,East Boston Memory Test (EBMT) Delayed Recall: House,"east boston, memory, recall"
+cognition,7,DLAYFIR7,East Boston Memory Test (EBMT) Delayed Recall: On Fire,"east boston, memory, recall"
+cognition,7,DLAYFMN7,East Boston Memory Test (EBMT) Delayed Recall: Fireman,"east boston, memory, recall"
+cognition,7,DLAYCLM7,East Boston Memory Test (EBMT) Delayed Recall: Climb In,"east boston, memory, recall"
+cognition,7,DLAYCH27,East Boston Memory Test (EBMT) Delayed Recall: Children (2),"east boston, memory, recall"
+cognition,7,DLAYRES7,East Boston Memory Test (EBMT) Delayed Recall: Rescued,"east boston, memory, recall"
+cognition,7,DLAYMIN7,East Boston Memory Test (EBMT) Delayed Recall: Minor,"east boston, memory, recall"
+cognition,7,DLAYINJ7,East Boston Memory Test (EBMT) Delayed Recall: Injuries,"east boston, memory, recall"
+cognition,7,DLAYEVR7,East Boston Memory Test (EBMT) Delayed Recall: Everyone,"east boston, memory, recall"
+cognition,7,DLAYWEL7,East Boston Memory Test (EBMT) Delayed Recall: Well,"east boston, memory, recall"
+cognition,7,TOTIDE27,East Boston Memory Test (EBMT) Delayed Recall: Total Ideas,"east boston, memory, recall"
+hormones,7,E2AVE7,"Estradiol (average, pg/mL)",estradiol
+hormones,7,FSH7,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,7,T7,Testosterone (ng/dL),testosterone
+hormones,7,FLGCV7,Both Estradiol (E2) results >20 pg/mL & coefficient of variation(CV) >15 percent,estradiol
+hormones,7,FLGDIF7,1 or both Estradiol (E2) results <=20 pg/mL & difference between them is >10 pg/,estradiol
+blood draw timing,7,BLDDRAW7,Blood drawn,"blood draw, blood drawn"
+blood draw timing,7,BLDRWAT7,Blood draw attempted,blood draw
+blood draw timing,7,CYCDAY7,Day of cycle,day of cycle
+menopause status,7,STATUS7,Menopausal status,menopausal status
+hormone therapy,7,ESTROG17,Estrogen pills #1,estrogen
+hormone therapy,7,ESTRTW17,Estrogen pills #1 taken two times/week for the last month,estrogen
+hormone therapy,7,ESTROG27,Estrogen pills #2,estrogen
+hormone therapy,7,ESTRTW27,Estrogen pills #2 taken two times/week for the last month,estrogen
+hormone therapy,7,ESTRDA17,Estrogen #1 prescription daily or off & on,estrogen
+hormone therapy,7,ESTRDA27,Estrogen #2 prescription daily or off & on,estrogen
+hormone therapy,7,ESTRNJ17,Estrogen injection/patch #1,estrogen
+hormone therapy,7,EINJTW17,Estrogen injection/patch #1 taken two times/week for the last month,estrogen
+hormone therapy,7,ESTRNJ27,Estrogen injection/patch #2,estrogen
+hormone therapy,7,EINJTW27,Estrogen injection/patch #2 taken two times/week for the last month,estrogen
+hormone therapy,7,COMBIN17,Combination estrogen/progestin #1,"estrogen, progestin"
+hormone therapy,7,COMBTW17,Combination estrogen/progestin #1 taken two times/week for the last month,"estrogen, progestin"
+hormone therapy,7,COMBIN27,Combination estrogen/progestin #2,"estrogen, progestin"
+hormone therapy,7,COMBTW27,Combination estrogen/progestin #2 taken two times/week for the last month,"estrogen, progestin"
+hormone therapy,7,PROGES17,Progestin pills #1,progestin
+hormone therapy,7,PROGTW17,Progestin pills #1 taken two times/week for the last month,progestin
+hormone therapy,7,PROGES27,Progestin pills #2,progestin
+hormone therapy,7,PROGTW27,Progestin pills #2 taken two times/week for the last month,progestin
+hormone therapy,7,PROGDA17,Progestin #1 prescription daily or off & on,progestin
+hormone therapy,7,PROGDA27,Progestin #2 prescription daily or off & on,progestin
+hormone therapy,7,ESTLSTV7,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,7,HORMOTH7,Take hormones for other reasons,hormone
+hormone therapy,7,DONTKNO7,Don't know/remember why take hormones,hormone
+hormone therapy,7,HORMDAY7,Last took hormones day,hormone
+hormone therapy,7,DNTKNOW7,Don't know why stopped hormones,hormone
+hormone therapy,7,STOPOTH7,Stopped hormones other reason,hormone
+hormone therapy,7,NOREASO7,Stopped hormones no reason given,hormone
+hormone therapy,7,NEWSRPT7,Stopped hormones news/media reports,hormone
+hormone therapy,7,SOYYSNO7,Soy protein/phytoestrogen powders/pills,estrogen
+hormone therapy,7,HRMDAY7,Hormone measures day,hormone
+hormone therapy,7,FSH7,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,7,SHBG7,Sex hormone-binding globulin (nM),hormone
+surgery,7,HYSTERE7,Hysterectomy since last visit,hysterectomy
+surgery,7,HYSTDAY7,Day of hysterectomy,hysterectomy
+surgery,7,OOPHORE7,Ovaries removed since last visit,ovaries removed
+surgery,7,ONEOVAR7,One or both ovaries removed,ovaries removed
+sleep,7,SLEEP17,Over-the-counter (OTC) sleep medication #1,sleep
+sleep,7,SLEPTW17,Over-the-counter (OTC) sleep medication #1 taken two times/week for the last mon,sleep
+sleep,7,SLEEP27,Over-the-counter (OTC) sleep medication #2,sleep
+sleep,7,SLEPTW27,Over-the-counter (OTC) sleep medication #2 taken two times/week for the last mon,sleep
+sleep,7,RESTLES7,Sleep was restless past week,sleep
+sleep,7,TRBLSLE7,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,7,SLEEPQL7,Sleep quality overall past month,sleep
+anxiety,7,NERVS17,Nervous condition medication #1,nervous
+anxiety,7,NERVTW17,Nervous condition medication #1 taken two times/week for the last month,nervous
+anxiety,7,NERVS27,Nervous condition medication #2,nervous
+anxiety,7,NERVTW27,Nervous condition medication #2 taken two times/week for the last month,nervous
+anxiety,7,FEARFUL7,Felt fearful past week,fearful
+anxiety,7,IRRITAB7,Irritability past 2 weeks,irritab
+anxiety,7,BOTIRRT7,Bothered by irritability,irritab
+anxiety,7,NRVOUS7,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,7,BOTNERV7,Bothered by tenseness,tense
+anxiety,7,HARTRAC7,Heart pounding/racing past 2 weeks,heart pound
+anxiety,7,FEARFULA7,Feeling fearful past 2 weeks,fearful
+anxiety,7,IRRIPAN7,Irritable this week,irritab
+anxiety,7,NERVPAN7,Nervous this week,nervous
+anxiety,7,RESTLESA7,Nervous/restless,nervous
+depression,7,DEPRESS7,Felt depressed past week,depress
+vasomotor,7,HOTFLAS7,Hot flashes past 2 weeks,hot flash
+vasomotor,7,NUMHOTF7,Hot flashes/flushes times/day,hot flash
+vasomotor,7,BOTHOTF7,Bothered by hot flashes,hot flash
+vasomotor,7,COLDSWE7,Cold sweats past 2 weeks,cold sweat
+vasomotor,7,NUMCLDS7,Cold sweats times/day,cold sweat
+vasomotor,7,BOTCLDS7,Bothered by cold sweats,cold sweat
+vasomotor,7,NITESWE7,Night sweats past 2 weeks,night sweat
+vasomotor,7,NUMNITS7,Night sweats times/night,night sweat
+vasomotor,7,BOTNITS7,Bothered by night sweats,night sweat
+covariates,7,RACE,Race/ethnicity,"race, ethnic"
+covariates,7,PSITECA7,Primary site of cancer,site
+covariates,7,SITESPE7,Other site of cancer-specify,site
+covariates,7,PROFDEG7,Professional degree of health care provider (HCP),degree
+covariates,7,SPECIFY7,Professional degree - other specify,degree
+covariates,7,SMOKERE7,Smoked regularly since last visit,smok
+covariates,7,AVCIGDA7,Average cigarettes/day since last visit,cigarette
+covariates,7,HHMEMSM7,Household members who smoke,smok
+covariates,7,HOMEXPD7,Days exposed to smoke in home past week,smok
+covariates,7,HOMEXPH7,Hours exposed to smoke in home past week,smok
+covariates,7,WRKEXPD7,"Past 7 days, days exposed to smoke - work",smok
+covariates,7,WRKEXPH7,Hours/day at work exposed to smoke,smok
+covariates,7,WRKEXPE7,Number people smoking when exposed to smoke-work,smok
+covariates,7,TOTEXPH7,Total hours exposed to smoke-other places,smok
+covariates,7,HOW_HAR7,How hard to pay for basics,"pay for, basics"
+covariates,7,BCRACE7,Because of race,race
+covariates,7,BCETHN7,Because of ethnicity,ethnic
+covariates,7,BMI7,Body Mass Index (BMI),"body mass, bmi"
+cognition,8,IMPRMEM8,Improve memory,memory
+cognition,8,ACUPMEM8,Acupuncture - Improve Memory,memory
+cognition,8,BCOHMEM8,Black cohosh - Improve Memory,memory
+cognition,8,DQUAMEM8,Dong Quai - Improve Memory,memory
+cognition,8,DIETMEM8,Nutritious diet - Improve Memory,memory
+cognition,8,EXERMEM8,Exercise - Improve Memory,memory
+cognition,8,FLAXMEM8,Flaxseed - Improve Memory,memory
+cognition,8,GINKMEM8,Ginkgo Biloba - Improve Memory,memory
+cognition,8,GINSMEM8,Ginseng - Improve Memory,memory
+cognition,8,GLUSMEM8,Glucosamine - Improve Memory,memory
+cognition,8,MYAMMEM8,Mexican yam - Improve Memory,memory
+cognition,8,PRAYMEM8,Prayer - Improve Memory,memory
+cognition,8,SELFMEM8,Self-help group - Improve Memory,memory
+cognition,8,SOYMEM8,Soy supplement - Improve Memory,memory
+cognition,8,WORTMEM8,St. John's wort - Improve Memory,memory
+cognition,8,WVITMEM8,Women's vitamins - Improve Memory,memory
+cognition,8,YOGAMEM8,Yoga - Improve Memory,memory
+cognition,8,BOTAMEM8,Botanica - Improve Memory,memory
+cognition,8,HTEAMEM8,Herbal Tea - Improve Memory,memory
+cognition,8,OTHMEM8,Other - Improve Memory,memory
+cognition,8,OT2MEM8,Other 2 - Improve Memory,memory
+cognition,8,OT3MEM8,Other 3 - Improve Memory,memory
+cognition,8,COGDAY8,Cognitive Function Day,cognitive
+cognition,8,LANGCOG8,Language of Cognitive Function,cognitive
+cognition,8,IMEDTHR8,East Boston Memory Test I (EBMT) Immediate Recall: Three,"east boston, memory, recall"
+cognition,8,IMEDCH18,East Boston Memory Test I (EBMT) Immediate Recall: Children (1),"east boston, memory, recall"
+cognition,8,IMEDHOU8,East Boston Memory Test I (EBMT) Immediate Recall: House,"east boston, memory, recall"
+cognition,8,IMEDFIR8,East Boston Memory Test I (EBMT) Immediate Recall: On Fire,"east boston, memory, recall"
+cognition,8,IMEDFMN8,East Boston Memory Test I (EBMT) Immediate Recall: Fireman,"east boston, memory, recall"
+cognition,8,IMEDCLM8,East Boston Memory Test I (EBMT) Immediate Recall: Climb In,"east boston, memory, recall"
+cognition,8,IMEDCH28,East Boston Memory Test I (EBMT) Immediate Recall: Children (2),"east boston, memory, recall"
+cognition,8,IMEDRES8,East Boston Memory Test I (EBMT) Immediate Recall: Rescued,"east boston, memory, recall"
+cognition,8,IMEDMIN8,East Boston Memory Test I (EBMT) Immediate Recall: Minor,"east boston, memory, recall"
+cognition,8,IMEDINJ8,East Boston Memory Test I (EBMT) Immediate Recall: Injuries,"east boston, memory, recall"
+cognition,8,IMEDEVR8,East Boston Memory Test I (EBMT) Immediate Recall: Everyone,"east boston, memory, recall"
+cognition,8,IMEDWEL8,East Boston Memory Test I (EBMT) Immediate Recall: Well,"east boston, memory, recall"
+cognition,8,TOTIDE18,East Boston Memory Test I (EBMT) Immediate Recall: Total Ideas,"east boston, memory, recall"
+cognition,8,SDMTSTA8,Symbol Digit Modalities Test (SDMT): Administration Status,symbol digit
+cognition,8,SDMTADM8,Symbol Digit Modalities Test (SDMT): Number of Test Administrations,symbol digit
+cognition,8,SDMTPRA8,Symbol Digit Modalities Test (SDMT): Number of Practice Items Correct,symbol digit
+cognition,8,SDMTATM8,Symbol Digit Modalities Test (SDMT): Number of Test Items Attempted,symbol digit
+cognition,8,SDMTCOR8,Symbol Digit Modalities Test (SDMT): Number of Test Items Correct,symbol digit
+cognition,8,DLAYTHR8,East Boston Memory Test II (EBMT) Delayed Recall: Three,"east boston, memory, recall"
+cognition,8,DLAYCH18,East Boston Memory Test II (EBMT) Delayed Recall: Children (1),"east boston, memory, recall"
+cognition,8,DLAYHOU8,East Boston Memory Test II (EBMT) Delayed Recall: House,"east boston, memory, recall"
+cognition,8,DLAYFIR8,East Boston Memory Test II (EBMT) Delayed Recall: On Fire,"east boston, memory, recall"
+cognition,8,DLAYFMN8,East Boston Memory Test II (EBMT) Delayed Recall: Fireman,"east boston, memory, recall"
+cognition,8,DLAYCLM8,East Boston Memory Test II (EBMT) Delayed Recall: Climb In,"east boston, memory, recall"
+cognition,8,DLAYCH28,East Boston Memory Test II (EBMT) Delayed Recall: Children (2),"east boston, memory, recall"
+cognition,8,DLAYRES8,East Boston Memory Test II (EBMT) Delayed Recall: Rescued,"east boston, memory, recall"
+cognition,8,DLAYMIN8,East Boston Memory Test II (EBMT) Delayed Recall: Minor,"east boston, memory, recall"
+cognition,8,DLAYINJ8,East Boston Memory Test II (EBMT) Delayed Recall: Injuries,"east boston, memory, recall"
+cognition,8,DLAYEVR8,East Boston Memory Test II (EBMT) Delayed Recall: Everyone,"east boston, memory, recall"
+cognition,8,DLAYWEL8,East Boston Memory Test II (EBMT) Delayed Recall: Well,"east boston, memory, recall"
+cognition,8,TOTIDE28,East Boston Memory Test II (EBMT) Delayed Recall: Total Ideas,"east boston, memory, recall"
+hormones,8,E2AVE8,"Estradiol (average, pg/mL)",estradiol
+hormones,8,FSH8,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,8,T8,Testosterone (ng/dL),testosterone
+hormones,8,FLGCV8,Both Estradiol (E2)>20 pg/mL & coefficient of variation (CV)>15%,estradiol
+hormones,8,FLGDIF8,1 or both Estradiol (E2)<=20 pg/mL & difference between them is >10 pg/mL,estradiol
+blood draw timing,8,BLDDRAW8,Blood Drawn,"blood draw, blood drawn"
+blood draw timing,8,BLDRWAT8,Blood Draw Attempted,blood draw
+blood draw timing,8,CYCDAY8,Day of cycle,day of cycle
+menopause status,8,STATUS8,Menopausal Status,menopausal status
+hormone therapy,8,ESTROG18,Estrogen pills #1,estrogen
+hormone therapy,8,ESTRTW18,Estrogen pills #1 taken two times/week for the last month,estrogen
+hormone therapy,8,ESTROG28,Estrogen pills #2,estrogen
+hormone therapy,8,ESTRTW28,Estrogen pills #2 taken two times/week for the last month,estrogen
+hormone therapy,8,ESTRDA18,Estrogen #1 prescription daily or off & on,estrogen
+hormone therapy,8,ESTRDA28,Estrogen #2 prescription daily or off & on,estrogen
+hormone therapy,8,ESTRNJ18,Estrogen injection/patch #1,estrogen
+hormone therapy,8,EINJTW18,Estrogen injection/patch #1 taken two times/week for the last month,estrogen
+hormone therapy,8,ESTRNJ28,Estrogen injection/patch #2,estrogen
+hormone therapy,8,EINJTW28,Estrogen injection/patch #2 taken two times/week for the last month,estrogen
+hormone therapy,8,COMBIN18,Combination estrogen/progestin #1,"estrogen, progestin"
+hormone therapy,8,COMBTW18,Combination estrogen/progestin #1 taken two times/week for the last month,"estrogen, progestin"
+hormone therapy,8,COMBIN28,Combination estrogen/progestin #2,"estrogen, progestin"
+hormone therapy,8,COMBTW28,Combination estrogen/progestin #2 taken two times/week for the last month,"estrogen, progestin"
+hormone therapy,8,PROGES18,Progestin pills #1,progestin
+hormone therapy,8,PROGTW18,Progestin pills #1 taken two times/week for the last month,progestin
+hormone therapy,8,PROGES28,Progestin pills #2,progestin
+hormone therapy,8,PROGTW28,Progestin pills #2 taken two times/week for the last month,progestin
+hormone therapy,8,PROGDA18,Progestin #1 prescription daily or off & on,progestin
+hormone therapy,8,PROGDA28,Progestin #2 prescription daily or off & on,progestin
+hormone therapy,8,OHRM_18,Other prescription hormone medication #1,hormone
+hormone therapy,8,OHRMMO18,Other prescription hormone #1 taken during past month,hormone
+hormone therapy,8,OHRM_28,Other prescription hormone medication #2,hormone
+hormone therapy,8,OHRMMO28,Other prescription hormone #2 taken during past month,hormone
+hormone therapy,8,OHRM_38,Other prescription hormone medication #3,hormone
+hormone therapy,8,OHRMMO38,Other prescription hormone #3 taken during past month,hormone
+hormone therapy,8,OHRM_48,Other prescription hormone medication #4,hormone
+hormone therapy,8,OHRMMO48,Other prescription hormone #4 taken during past month,hormone
+hormone therapy,8,ESTLSTV8,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,8,HORMOTH8,Take hormones for other reasons,hormone
+hormone therapy,8,DONTKNO8,Don't know/remember why take hormones,hormone
+hormone therapy,8,HORMDAY8,Last Took Hormones Day,hormone
+hormone therapy,8,DNTKNOW8,Don't know why stopped hormones,hormone
+hormone therapy,8,STOPOTH8,Stopped hormones other reason,hormone
+hormone therapy,8,NOREASO8,Stopped hormones no reason given,hormone
+hormone therapy,8,NEWSRPT8,Stopped hormones news/media reports,hormone
+hormone therapy,8,SOYYSNO8,Soy protein/phytoestrogen powders/pills,estrogen
+hormone therapy,8,STRTEST8,MAIL: Start using estrogen/progestin since last visit,"estrogen, progestin"
+hormone therapy,8,STPESTR8,MAIL: Stopped using estrogen/progestin since last visit,"estrogen, progestin"
+hormone therapy,8,HRMDAY8,Hormone measures Day,hormone
+hormone therapy,8,FSH8,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,8,SHBG8,Sex hormone-binding globulin (nM),hormone
+surgery,8,HYSTERE8,Hysterectomy since last visit,hysterectomy
+surgery,8,HYSTDAY8,Day of hysterectomy,hysterectomy
+surgery,8,OOPHORE8,Ovaries removed since last visit,ovaries removed
+surgery,8,ONEOVAR8,One or both ovaries removed,ovaries removed
+sleep,8,SLEEP18,Over-the-counter (OTC) Sleep medication #1,sleep
+sleep,8,SLEPTW18,Over-the-counter (OTC) Sleep medication #1 taken two times/week for the last mon,sleep
+sleep,8,SLEEP28,Over-the-counter (OTC) Sleep medication #2,sleep
+sleep,8,SLEPTW28,Over-the-counter (OTC) Sleep medication #2 taken two times/week for the last mon,sleep
+sleep,8,RESTLES8,Sleep was restless past week,sleep
+sleep,8,TRBLSLE8,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,8,SLEEPQL8,Sleep quality overall past month,sleep
+anxiety,8,NERVS18,Nervous condition medication #1,nervous
+anxiety,8,NERVTW18,Nervous condition medication #1 taken two times/week for the last month,nervous
+anxiety,8,NERVS28,Nervous condition medication #2,nervous
+anxiety,8,NERVTW28,Nervous condition medication #2 taken two times/week for the last month,nervous
+anxiety,8,FEARFUL8,Felt fearful past week,fearful
+anxiety,8,NERV4WK8,Very nervous last month,nervous
+anxiety,8,IRRITAB8,Irritability past 2 weeks,irritab
+anxiety,8,BOTIRRT8,Bothered by irritability,irritab
+anxiety,8,NRVOUS8,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,8,BOTNERV8,Bothered by tenseness,tense
+anxiety,8,HARTRAC8,Heart pounding/racing past 2 weeks,heart pound
+anxiety,8,FEARFULA8,Feeling fearful past 2 weeks,fearful
+anxiety,8,IRRIPAN8,Irritable this week,irritab
+anxiety,8,NERVPAN8,Nervous this week,nervous
+depression,8,DEPRESS8,Felt depressed past week,depress
+vasomotor,8,HOTFLAS8,Hot flashes past 2 weeks,hot flash
+vasomotor,8,NUMHOTF8,Hot flashes/flushes times/day,hot flash
+vasomotor,8,BOTHOTF8,Bothered by hot flashes,hot flash
+vasomotor,8,COLDSWE8,Cold sweats past 2 weeks,cold sweat
+vasomotor,8,NUMCLDS8,Cold sweats times/day,cold sweat
+vasomotor,8,BOTCLDS8,Bothered by cold sweats,cold sweat
+vasomotor,8,NITESWE8,Night sweats past 2 weeks,night sweat
+vasomotor,8,NUMNITS8,Night sweats times/night,night sweat
+vasomotor,8,BOTNITS8,Bothered by night sweats,night sweat
+covariates,8,PSITECA8,Primary site of cancer,site
+covariates,8,SITESPE8,Other site of cancer-specify,site
+covariates,8,PROFDEG8,Professional degree of health care provider,degree
+covariates,8,SPECIFY8,Professional degree - other specify,degree
+covariates,8,SMOKERE8,Smoked regularly since last visit,smok
+covariates,8,AVCIGDA8,Average cigarettes/day since last visit,cigarette
+covariates,8,HHMEMSM8,Household members who smoke,smok
+covariates,8,HOMEXPD8,Days exposed to smoke in home past week,smok
+covariates,8,HOMEXPH8,Hours exposed to smoke in home past week,smok
+covariates,8,WRKEXPD8,"Past 7 days, days exposed to smoke - work",smok
+covariates,8,WRKEXPH8,Hours/day at work exposed to smoke,smok
+covariates,8,WRKEXPE8,Number people smoking when exposed to smoke-work,smok
+covariates,8,TOTEXPH8,Total hours exposed to smoke-other places,smok
+covariates,8,HOW_HAR8,How hard to pay for basics,"pay for, basics"
+covariates,8,BMI8,Body Mass Index,body mass
+covariates,8,RACE,Race/Ethnicity,"race, ethnic"
+cognition,9,IMPRMEM9,Improve memory,memory
+cognition,9,ACUPMEM9,Acupuncture - Improve Memory,memory
+cognition,9,BCOHMEM9,Black cohosh - Improve Memory,memory
+cognition,9,DQUAMEM9,Dong Quai - Improve Memory,memory
+cognition,9,DIETMEM9,Nutritious diet - Improve Memory,memory
+cognition,9,EXERMEM9,Exercise - Improve Memory,memory
+cognition,9,FLAXMEM9,Flaxseed - Improve Memory,memory
+cognition,9,GINKMEM9,Ginkgo Biloba - Improve Memory,memory
+cognition,9,GINSMEM9,Ginseng - Improve Memory,memory
+cognition,9,GLUSMEM9,Glucosamine - Improve Memory,memory
+cognition,9,MYAMMEM9,Mexican yam - Improve Memory,memory
+cognition,9,PRAYMEM9,Prayer - Improve Memory,memory
+cognition,9,SELFMEM9,Self-help group - Improve Memory,memory
+cognition,9,SOYMEM9,Soy supplement - Improve Memory,memory
+cognition,9,WORTMEM9,St. John's wort - Improve Memory,memory
+cognition,9,WVITMEM9,Women's vitamins - Improve Memory,memory
+cognition,9,YOGAMEM9,Yoga - Improve Memory,memory
+cognition,9,BOTAMEM9,Botanica - Improve Memory,memory
+cognition,9,HTEAMEM9,Herbal Tea - Improve Memory,memory
+cognition,9,OTHMEM9,Other - Improve Memory,memory
+cognition,9,OT2MEM9,Other 2 - Improve Memory,memory
+cognition,9,OT3MEM9,Other 3 - Improve Memory,memory
+cognition,9,COGDAY9,Cognitive Function Day,cognitive
+cognition,9,LANGCOG9,Language of Cognitive Function,cognitive
+cognition,9,IMEDTHR9,East Boston Memory Test I (EBMT) Immediate Recall: Three,"east boston, memory, recall"
+cognition,9,IMEDCH19,East Boston Memory Test I (EBMT) Immediate Recall: Children (1),"east boston, memory, recall"
+cognition,9,IMEDHOU9,East Boston Memory Test I (EBMT) Immediate Recall: House,"east boston, memory, recall"
+cognition,9,IMEDFIR9,East Boston Memory Test I (EBMT) Immediate Recall: On Fire,"east boston, memory, recall"
+cognition,9,IMEDFMN9,East Boston Memory Test I (EBMT) Immediate Recall: Fireman,"east boston, memory, recall"
+cognition,9,IMEDCLM9,East Boston Memory Test I (EBMT) Immediate Recall: Climb In,"east boston, memory, recall"
+cognition,9,IMEDCH29,East Boston Memory Test I (EBMT) Immediate Recall: Children (2),"east boston, memory, recall"
+cognition,9,IMEDRES9,East Boston Memory Test I (EBMT) Immediate Recall: Rescued,"east boston, memory, recall"
+cognition,9,IMEDMIN9,East Boston Memory Test I (EBMT) Immediate Recall: Minor,"east boston, memory, recall"
+cognition,9,IMEDINJ9,East Boston Memory Test I (EBMT) Immediate Recall: Injuries,"east boston, memory, recall"
+cognition,9,IMEDEVR9,East Boston Memory Test I (EBMT) Immediate Recall: Everyone,"east boston, memory, recall"
+cognition,9,IMEDWEL9,East Boston Memory Test I (EBMT) Immediate Recall: Well,"east boston, memory, recall"
+cognition,9,TOTIDE19,East Boston Memory Test I (EBMT) Immediate Recall: Total Ideas,"east boston, memory, recall"
+cognition,9,SDMTSTA9,Symbol Digit Modalities Test (SDMT): Administration Status,symbol digit
+cognition,9,SDMTADM9,Symbol Digit Modalities Test (SDMT): Number of Test Administrations,symbol digit
+cognition,9,SDMTPRA9,Symbol Digit Modalities Test (SDMT): Number of Practice Items Correct,symbol digit
+cognition,9,SDMTATM9,Symbol Digit Modalities Test (SDMT): Number of Test Items Attempted,symbol digit
+cognition,9,SDMTCOR9,Symbol Digit Modalities Test (SDMT): Number of Test Items Correct,symbol digit
+cognition,9,DLAYTHR9,East Boston Memory Test II (EBMT) Delayed Recall: Three,"east boston, memory, recall"
+cognition,9,DLAYCH19,East Boston Memory Test II (EBMT) Delayed Recall: Children (1),"east boston, memory, recall"
+cognition,9,DLAYHOU9,East Boston Memory Test II (EBMT) Delayed Recall: House,"east boston, memory, recall"
+cognition,9,DLAYFIR9,East Boston Memory Test II (EBMT) Delayed Recall: On Fire,"east boston, memory, recall"
+cognition,9,DLAYFMN9,East Boston Memory Test II (EBMT) Delayed Recall: Fireman,"east boston, memory, recall"
+cognition,9,DLAYCLM9,East Boston Memory Test II (EBMT) Delayed Recall: Climb In,"east boston, memory, recall"
+cognition,9,DLAYCH29,East Boston Memory Test II (EBMT) Delayed Recall: Children (2),"east boston, memory, recall"
+cognition,9,DLAYRES9,East Boston Memory Test II (EBMT) Delayed Recall: Rescued,"east boston, memory, recall"
+cognition,9,DLAYMIN9,East Boston Memory Test II (EBMT) Delayed Recall: Minor,"east boston, memory, recall"
+cognition,9,DLAYINJ9,East Boston Memory Test II (EBMT) Delayed Recall: Injuries,"east boston, memory, recall"
+cognition,9,DLAYEVR9,East Boston Memory Test II (EBMT) Delayed Recall: Everyone,"east boston, memory, recall"
+cognition,9,DLAYWEL9,East Boston Memory Test II (EBMT) Delayed Recall: Well,"east boston, memory, recall"
+cognition,9,TOTIDE29,East Boston Memory Test II (EBMT) Delayed Recall: Total Ideas,"east boston, memory, recall"
+hormones,9,E2AVE9,"Estradiol (average, pg/mL)",estradiol
+hormones,9,FSH9,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,9,T9,Testosterone (ng/dL),testosterone
+hormones,9,FLGCV9,Both Estradiol results (E2) more than 20 pg/mL & within-subject coefficient of v,estradiol
+hormones,9,FLGDIF9,One or both Estradiol results (E2) are less than or equal to 20 pg/mL and the di,estradiol
+blood draw timing,9,BLDDRAW9,Blood Drawn,"blood draw, blood drawn"
+blood draw timing,9,BLDRWAT9,Blood Draw Attempted,blood draw
+blood draw timing,9,CYCDAY9,Day of cycle,day of cycle
+menopause status,9,STATUS9,Menopausal Status,menopausal status
+hormone therapy,9,ESTROG19,Estrogen pills #1,estrogen
+hormone therapy,9,ESTRTW19,Estrogen pills #1 taken 2 times/week for the last month,estrogen
+hormone therapy,9,ESTROG29,Estrogen pills #2,estrogen
+hormone therapy,9,ESTRTW29,Estrogen pills #2 taken 2 times/week for the last month,estrogen
+hormone therapy,9,ESTRDA19,Estrogen #1 prescription daily or off & on,estrogen
+hormone therapy,9,ESTRDA29,Estrogen #2 prescription daily or off & on,estrogen
+hormone therapy,9,ESTRNJ19,Estrogen injection/patch #1,estrogen
+hormone therapy,9,EINJTW19,Estrogen injection/patch #1 taken 2 times/week for the last month,estrogen
+hormone therapy,9,ESTRNJ29,Estrogen injection/patch #2,estrogen
+hormone therapy,9,EINJTW29,Estrogen injection/patch #2 taken 2 times/week for the last month,estrogen
+hormone therapy,9,COMBIN19,Combination estrogen/progestin #1,"estrogen, progestin"
+hormone therapy,9,COMBTW19,Combination estrogen/progestin #1 taken 2 times/week for the last month,"estrogen, progestin"
+hormone therapy,9,COMBIN29,Combination estrogen/progestin #2,"estrogen, progestin"
+hormone therapy,9,COMBTW29,Combination estrogen/progestin #2 taken 2 times/week for the last month,"estrogen, progestin"
+hormone therapy,9,PROGES19,Progestin pills #1,progestin
+hormone therapy,9,PROGTW19,Progestin pills #1 taken 2 times/week for the last month,progestin
+hormone therapy,9,PROGES29,Progestin pills #2,progestin
+hormone therapy,9,PROGTW29,Progestin pills #2 taken 2 times/week for the last month,progestin
+hormone therapy,9,PROGDA19,Progestin #1 prescription daily or off & on,progestin
+hormone therapy,9,PROGDA29,Progestin #2 prescription daily or off & on,progestin
+hormone therapy,9,OHRM_19,Other prescription hormone medication #1,hormone
+hormone therapy,9,OHRMMO19,Other prescription hormone #1 taken during the past month,hormone
+hormone therapy,9,OHRM_29,Other prescription hormone medication #2,hormone
+hormone therapy,9,OHRMMO29,Other prescription hormone #2 taken during the past month,hormone
+hormone therapy,9,OHRM_39,Other prescription hormone medication #3,hormone
+hormone therapy,9,OHRMMO39,Other prescription hormone #3 taken during the past month,hormone
+hormone therapy,9,OHRM_49,Other prescription hormone medication #4,hormone
+hormone therapy,9,OHRMMO49,Other prescription hormone #4 taken during the past month,hormone
+hormone therapy,9,ESTLSTV9,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,9,HORMOTH9,Take hormones for other reasons,hormone
+hormone therapy,9,DONTKNO9,Don't know/remember why take hormones,hormone
+hormone therapy,9,HORMDAY9,Last Took Hormones Day,hormone
+hormone therapy,9,DNTKNOW9,Don't know why stopped hormones,hormone
+hormone therapy,9,STOPOTH9,Stopped hormones other reason,hormone
+hormone therapy,9,NOREASO9,Stopped hormones no reason given,hormone
+hormone therapy,9,NEWSRPT9,Stopped hormones news/media reports,hormone
+hormone therapy,9,SOYYSNO9,Soy protein/phytoestrogen powders/pills,estrogen
+hormone therapy,9,STRTEST9,MAIL: Start using estrogen/progestin since last visit,"estrogen, progestin"
+hormone therapy,9,STPESTR9,MAIL: Stopped using estrogen/progestin since last visit,"estrogen, progestin"
+hormone therapy,9,HRMDAY9,Hormone measures Day,hormone
+hormone therapy,9,FSH9,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,9,SHBG9,Sex hormone-binding globulin (nM),hormone
+surgery,9,HYSTERE9,Hysterectomy since last visit,hysterectomy
+surgery,9,HYSTDAY9,Day of hysterectomy,hysterectomy
+surgery,9,OOPHORE9,Ovaries removed since last visit,ovaries removed
+surgery,9,ONEOVAR9,One or both ovaries removed,ovaries removed
+surgery,9,BOTHOVR9,FMP: Both ovaries removed since last visit,ovaries removed
+sleep,9,SLEEP19,Over-the-counter (OTC) Sleep medication #1,sleep
+sleep,9,SLEPTW19,Over-the-counter (OTC) Sleep medication #1 taken 2 times/week for the last month,sleep
+sleep,9,SLEEP29,Over-the-counter (OTC) Sleep medication #2,sleep
+sleep,9,SLEPTW29,Over-the-counter (OTC) Sleep medication #2 taken 2 times/week for the last month,sleep
+sleep,9,RESTLES9,Sleep was restless past week,sleep
+sleep,9,TRBLSLE9,Trouble falling asleep past 2 weeks,"sleep, falling asleep"
+sleep,9,SLEEPQL9,Sleep quality overall past month,sleep
+anxiety,9,NERVS19,Nervous condition medication #1,nervous
+anxiety,9,NERVTW19,Nervous condition medication #1 taken 2 times/week for the last month,nervous
+anxiety,9,NERVS29,Nervous condition medication #2,nervous
+anxiety,9,NERVTW29,Nervous condition medication #2 taken 2 times/week for the last month,nervous
+anxiety,9,FEARFUL9,Felt fearful past week,fearful
+anxiety,9,IRRITAB9,Irritability past 2 weeks,irritab
+anxiety,9,BOTIRRT9,Bothered by irritability,irritab
+anxiety,9,NRVOUS9,Tense/nervous past 2 weeks,"nervous, tense"
+anxiety,9,BOTNERV9,Bothered by tenseness,tense
+anxiety,9,HARTRAC9,Heart pounding/racing past 2 weeks,heart pound
+anxiety,9,FEARFULA9,Feeling fearful past 2 weeks,fearful
+anxiety,9,IRRIPAN9,Irritable this week,irritab
+anxiety,9,NERVPAN9,Nervous this week,nervous
+depression,9,MENODEP9,"During menopause, depressed",depress
+depression,9,DEPRESS9,Felt depressed past week,depress
+vasomotor,9,HOTFLAS9,Hot flashes past 2 weeks,hot flash
+vasomotor,9,NUMHOTF9,Hot flashes/flushes times/day,hot flash
+vasomotor,9,BOTHOTF9,Bothered by hot flashes,hot flash
+vasomotor,9,COLDSWE9,Cold sweats past 2 weeks,cold sweat
+vasomotor,9,NUMCLDS9,Cold sweats times/day,cold sweat
+vasomotor,9,BOTCLDS9,Bothered by cold sweats,cold sweat
+vasomotor,9,NITESWE9,Night sweats past 2 weeks,night sweat
+vasomotor,9,NUMNITS9,Night sweats times/night,night sweat
+vasomotor,9,BOTNITS9,Bothered by night sweats,night sweat
+covariates,9,PSITECA9,Primary site of cancer,site
+covariates,9,SITESPE9,Other site of cancer-specify,site
+covariates,9,PROFDEG9,Professional degree of health care provider,degree
+covariates,9,SPECIFY9,Professional degree - other specify,degree
+covariates,9,SMOKERE9,Smoked regularly since last visit,smok
+covariates,9,AVCIGDA9,Average cigarettes/day since last visit,cigarette
+covariates,9,HHMEMSM9,Household members who smoke,smok
+covariates,9,HOMEXPD9,Days exposed to smoke in home past week,smok
+covariates,9,HOMEXPH9,Hours exposed to smoke in home past week,smok
+covariates,9,WRKEXPD9,"Past 7 days, days exposed to smoke - work",smok
+covariates,9,WRKEXPH9,Hours/day at work exposed to smoke,smok
+covariates,9,WRKEXPE9,Number people smoking when exposed to smoke-work,smok
+covariates,9,TOTEXPH9,Total hours exposed to smoke-other places,smok
+covariates,9,HOW_HAR9,How hard to pay for basics,"pay for, basics"
+covariates,9,BMI9,Body Mass Index,body mass
+covariates,9,EFP9,Ethnic Foods Pages (EFP) Food page administered,ethnic
+covariates,9,LANGEFP9,Language of Ethnic Foods Pages (EFP),ethnic
+covariates,9,EFPKCAL9,Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Kilocalories (KCAL) - tota,ethnic
+covariates,9,EFPPROT9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Protein, gms",ethnic
+covariates,9,EFPFAT9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Fat, gms",ethnic
+covariates,9,EFPCARB9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Carbohydrates, gms",ethnic
+covariates,9,EFPCALC9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Calcium, mg",ethnic
+covariates,9,EFPPHOS9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Phosphorus, mg",ethnic
+covariates,9,EFPFE9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Iron, mg",ethnic
+covariates,9,EFPNA9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Sodium, mg",ethnic
+covariates,9,EFPPOTA9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Potassium, mg",ethnic
+covariates,9,EFPAIUI9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) A_IU, international units",ethnic
+covariates,9,EFPARE9,"Ethnic Foods Pages (EFP) Daily dietary estimate, A_RE",ethnic
+covariates,9,EFPB19,"Ethnic Foods Pages (EFP) Daily dietary estimate B1, mg",ethnic
+covariates,9,EFPRIBO9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Riboflavin, mg",ethnic
+covariates,9,EFPNIAC9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Niacin, mg",ethnic
+covariates,9,EFPVITC9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Vitamin C, mg",ethnic
+covariates,9,EFPSFAT9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Saturated Fat, gms",ethnic
+covariates,9,EFPOLEC9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Oleic Acid, gms",ethnic
+covariates,9,EFPLIN9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Linoleic Acid, gms",ethnic
+covariates,9,EFPCHOL9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Cholesterol, mg",ethnic
+covariates,9,EFPDFIB9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Dietary Fiber, gms",ethnic
+covariates,9,EFPFOL9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Folate, mcg",ethnic
+covariates,9,EFPVITE9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Vitamin E, a-TE",ethnic
+covariates,9,EFPZINC9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Zinc, mg",ethnic
+covariates,9,EFPANZN9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Animal Zinc, mg",ethnic
+covariates,9,EFPB69,"Ethnic Foods Pages (EFP) Daily dietary estimate B6, mg",ethnic
+covariates,9,EFPMG9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Magnesium, mg",ethnic
+covariates,9,EFPACAR9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) AlphaCarotene, mcg",ethnic
+covariates,9,EFPBCAR9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) BetaCarotene, mcg",ethnic
+covariates,9,EFPCRYP9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Cryptoxanthin, mcg",ethnic
+covariates,9,EFPLUT9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Lutein, mcg",ethnic
+covariates,9,EFPLYC9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Lycopene, mcg",ethnic
+covariates,9,EFPRET9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Retinol, mcg",ethnic
+covariates,9,EFPPROA9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Pro-A Carotenes, mcg",ethnic
+covariates,9,EFPGENI9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Genistein, mcg",ethnic
+covariates,9,EFPDAID9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Daidzein, mcg",ethnic
+covariates,9,EFPCOUM9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Coumestrol, mcg",ethnic
+covariates,9,EFPCAFF9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Caffeine, mg",ethnic
+covariates,9,EFPVITD9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Vitamin D, IU",ethnic
+covariates,9,EFPB129,"Ethnic Foods Pages (EFP) Daily dietary estimate B12, mcg",ethnic
+covariates,9,EFPTRAN9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Trans Fatty Acid, gms",ethnic
+covariates,9,EFPISOF9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Isoflavones, mg",ethnic
+covariates,9,EFPQUER9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Quercetin, mg",ethnic
+covariates,9,EFPOMEG9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Omega-3 FA, gms",ethnic
+covariates,9,EFPCOPP9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Copper, mg",ethnic
+covariates,9,EFPMANG9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Manganese, mg",ethnic
+covariates,9,EFPPANT9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Pantothenic Acid, mg",ethnic
+covariates,9,EFPDFE9,"Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Folate DFE, mcg_DFE",ethnic
+covariates,9,EFPBEAN9,Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Fiber from Beans,ethnic
+covariates,9,EFPFIBV9,Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Fiber from Vegetable/Fruit,ethnic
+covariates,9,EFPGRAI9,Ethnic Foods Pages (EFP) Daily Dietary Estimate (DDE) Fiber from Grains,ethnic
+covariates,9,EFPFRTS9,Ethnic Foods Pages (EFP) Number servings fruit or fruit juice,ethnic
+covariates,9,EFPFATS9,Ethnic Foods Pages (EFP) Servings of fats/sweets/snacks,ethnic
+covariates,9,EFPVEGS9,Ethnic Foods Pages (EFP) Number servings Vegetables,ethnic
+covariates,9,EFPVEGF9,Ethnic Foods Pages (EFP) Sum daily frequency Vegetables,ethnic
+covariates,9,EFPGRNS9,Ethnic Foods Pages (EFP) Number servings Grains,ethnic
+covariates,9,EFPGRNF9,Ethnic Foods Pages (EFP) Sum daily frequency Grains,ethnic
+covariates,9,EFPMTSV9,Ethnic Foods Pages (EFP) Number servings Meat,ethnic
+covariates,9,EFPMTFQ9,Ethnic Foods Pages (EFP) Sum daily frequency Meat,ethnic
+covariates,9,EFPDARS9,Ethnic Foods Pages (EFP) Number servings Dairy,ethnic
+covariates,9,EFPDARF9,Ethnic Foods Pages (EFP) Sum daily frequency Dairy,ethnic
+covariates,9,EFPFVSV9,Ethnic Foods Pages (EFP) Number servings Fruit + Vegetables,ethnic
+covariates,9,EFPFVFQ9,Ethnic Foods Pages (EFP) Sum daily frequency Fruit + Vegetables,ethnic
+covariates,9,RACE,Race/Ethnicity,"race, ethnic"
+cognition,10,IMPRMEM10,Improve memory,memory
+cognition,10,ACUPMEM10,Acupuncture - Improve memory,memory
+cognition,10,BCOHMEM10,Black cohosh - Improve memory,memory
+cognition,10,DQUAMEM10,Dong quai - Improve memory,memory
+cognition,10,DIETMEM10,Nutritious diet - Improve memory,memory
+cognition,10,EXERMEM10,Exercise - Improve memory,memory
+cognition,10,FLAXMEM10,Flaxseed - Improve memory,memory
+cognition,10,GINKMEM10,Ginkgo biloba - Improve memory,memory
+cognition,10,GINSMEM10,Ginseng - Improve memory,memory
+cognition,10,GLUSMEM10,Glucosamine - Improve memory,memory
+cognition,10,MYAMMEM10,Mexican yam - Improve memory,memory
+cognition,10,PRAYMEM10,Prayer - Improve memory,memory
+cognition,10,SELFMEM10,Self-help group - Improve memory,memory
+cognition,10,SOYMEM10,Soy supplement - Improve memory,memory
+cognition,10,WORTMEM10,St. John's wort - Improve memory,memory
+cognition,10,WVITMEM10,Women's vitamins - Improve memory,memory
+cognition,10,YOGAMEM10,Yoga - Improve memory,memory
+cognition,10,BOTAMEM10,Botanica - Improve memory,memory
+cognition,10,HTEAMEM10,Herbal tea - Improve memory,memory
+cognition,10,OTHMEM10,Other - Improve memory,memory
+cognition,10,OT2MEM10,Other 2 - Improve memory,memory
+cognition,10,OT3MEM10,Other 3 - Improve memory,memory
+cognition,10,COGDAY10,Cognitive function day,cognitive
+cognition,10,LANGCOG10,Language of cognitive function,cognitive
+cognition,10,IMEDTHR10,East Boston Memory Test I (EBMT) immediate recall of story: Three,"east boston, memory, recall"
+cognition,10,IMEDCH110,East Boston Memory Test I (EBMT) immediate recall of story: Children (1),"east boston, memory, recall"
+cognition,10,IMEDHOU10,East Boston Memory Test I (EBMT) immediate recall of story: House,"east boston, memory, recall"
+cognition,10,IMEDFIR10,East Boston Memory Test I (EBMT) immediate recall of story: On fire,"east boston, memory, recall"
+cognition,10,IMEDFMN10,East Boston Memory Test I (EBMT) immediate recall of story: Fireman,"east boston, memory, recall"
+cognition,10,IMEDCLM10,East Boston Memory Test I (EBMT) immediate recall of story: Climb in,"east boston, memory, recall"
+cognition,10,IMEDCH210,East Boston Memory Test I (EBMT) immediate recall of story: Children (2),"east boston, memory, recall"
+cognition,10,IMEDRES10,East Boston Memory Test I (EBMT) immediate recall of story: Rescued,"east boston, memory, recall"
+cognition,10,IMEDMIN10,East Boston Memory Test I (EBMT) immediate recall of story: Minor,"east boston, memory, recall"
+cognition,10,IMEDINJ10,East Boston Memory Test I (EBMT) immediate recall of story: Injuries,"east boston, memory, recall"
+cognition,10,IMEDEVR10,East Boston Memory Test I (EBMT) immediate recall of story: Everyone,"east boston, memory, recall"
+cognition,10,IMEDWEL10,East Boston Memory Test I (EBMT) immediate recall of story: Well,"east boston, memory, recall"
+cognition,10,TOTIDE110,East Boston Memory Test I (EBMT) immediate recall of story: Total ideas,"east boston, memory, recall"
+cognition,10,SDMTSTA10,Symbol Digit Modalities Test (SDMT): Administration Status,symbol digit
+cognition,10,SDMTADM10,Symbol Digit Modalities Test (SDMT): Number of Test Administrations,symbol digit
+cognition,10,SDMTPRA10,Symbol Digit Modalities Test (SDMT): Number of Practice Items Correct,symbol digit
+cognition,10,SDMTATM10,Symbol Digit Modalities Test (SDMT): Number of Test Items Attempted,symbol digit
+cognition,10,SDMTCOR10,Symbol Digit Modalities Test (SDMT): Number of Test Items Correct,symbol digit
+cognition,10,DLAYTHR10,East Boston Memory Test II (EBMT) delayed recall of story: Three,"east boston, memory, recall"
+cognition,10,DLAYCH110,East Boston Memory Test II (EBMT) delayed recall of story: Children (1),"east boston, memory, recall"
+cognition,10,DLAYHOU10,East Boston Memory Test II (EBMT) delayed recall of story: House,"east boston, memory, recall"
+cognition,10,DLAYFIR10,East Boston Memory Test II (EBMT) delayed recall of story: On fire,"east boston, memory, recall"
+cognition,10,DLAYFMN10,East Boston Memory Test II (EBMT) delayed recall of story: Fireman,"east boston, memory, recall"
+cognition,10,DLAYCLM10,East Boston Memory Test II (EBMT) delayed recall of story: Climb in,"east boston, memory, recall"
+cognition,10,DLAYCH210,East Boston Memory Test II (EBMT) delayed recall of story: Children (2),"east boston, memory, recall"
+cognition,10,DLAYRES10,East Boston Memory Test II (EBMT) delayed recall of story: Rescued,"east boston, memory, recall"
+cognition,10,DLAYMIN10,East Boston Memory Test II (EBMT) delayed recall of story: Minor,"east boston, memory, recall"
+cognition,10,DLAYINJ10,East Boston Memory Test II (EBMT) delayed recall of story: Injuries,"east boston, memory, recall"
+cognition,10,DLAYEVR10,East Boston Memory Test II (EBMT) delayed recall of story: Everyone,"east boston, memory, recall"
+cognition,10,DLAYWEL10,East Boston Memory Test II (EBMT) delayed recall of story: Well,"east boston, memory, recall"
+cognition,10,TOTIDE210,East Boston Memory Test II (EBMT) delayed recall of story: Total ideas,"east boston, memory, recall"
+hormones,10,E2AVE10,"Estradiol (average, pg/mL)",estradiol
+hormones,10,FSH10,Follicle-stimulating hormone (mIU/mL),follicle
+hormones,10,T10,Testosterone (ng/dL),testosterone
+hormones,10,FLGCV10,Both estradiol (E2) results is greater than 20 (pg/mL) and the coefficient of va,estradiol
+hormones,10,FLGDIF10,One or estradiol (E2) results is equal to or less than 20 (pg/mL) and the differ,estradiol
+blood draw timing,10,BLDDRAW10,Blood drawn,"blood draw, blood drawn"
+blood draw timing,10,BLDRWAT10,Blood draw attempted,blood draw
+blood draw timing,10,CYCDAY10,Day of cycle,day of cycle
+menopause status,10,STATUS10,Menopausal status,menopausal status
+hormone therapy,10,ESTROG110,Estrogen pills number one,estrogen
+hormone therapy,10,ESTRTW110,Estrogen pills number one taken at least two times per week for the last month,estrogen
+hormone therapy,10,ESTROG210,Estrogen pills number two,estrogen
+hormone therapy,10,ESTRTW210,Estrogen pills number two taken at least two times per week for the last month,estrogen
+hormone therapy,10,ESTRDA110,Estrogen number one prescription (RX) daily or off and on,estrogen
+hormone therapy,10,ESTRDA210,Estrogen number two prescription (RX) daily or off and on,estrogen
+hormone therapy,10,ESTRNJ110,Estrogen injection/patch number one,estrogen
+hormone therapy,10,EINJTW110,Estrogen injection/patch number one taken at least two times per week for the la,estrogen
+hormone therapy,10,ESTRNJ210,Estrogen injection/patch number two,estrogen
+hormone therapy,10,EINJTW210,Estrogen injection/patch number two taken at least two times per week for the la,estrogen
+hormone therapy,10,COMBIN110,Combination estrogen/progestin number one,"estrogen, progestin"
+hormone therapy,10,COMBTW110,Combination estrogen/progestin number one taken at least two times per week for,"estrogen, progestin"
+hormone therapy,10,COMBIN210,Combination estrogen/progestin number two,"estrogen, progestin"
+hormone therapy,10,COMBTW210,Combination estrogen/progestin number two taken at least two times per week for,"estrogen, progestin"
+hormone therapy,10,PROGES110,Progestin pills number one,progestin
+hormone therapy,10,PROGTW110,Progestin pills number one taken at least two times per week for the last month,progestin
+hormone therapy,10,PROGES210,Progestin pills number two,progestin
+hormone therapy,10,PROGTW210,Progestin pills number two taken at least two times per week for the last month,progestin
+hormone therapy,10,PROGDA110,Progestin number one prescription (RX) daily or off and on,progestin
+hormone therapy,10,PROGDA210,Progestin number two prescription (RX) daily or off and on,progestin
+hormone therapy,10,OHRM_110,Other prescription (RX) hormone medication number one,hormone
+hormone therapy,10,OHRMMO110,Other prescription (RX) hormone number one taken during past month,hormone
+hormone therapy,10,OHRM_210,Other prescription (RX) hormone medication number two,hormone
+hormone therapy,10,OHRMMO210,Other prescription (RX) hormone number two taken during past month,hormone
+hormone therapy,10,OHRM_310,Other prescription (RX) hormone medication number three,hormone
+hormone therapy,10,OHRMMO310,Other prescription (RX) hormone number three taken during past month,hormone
+hormone therapy,10,OHRM_410,Other prescription (RX) hormone medication number four,hormone
+hormone therapy,10,OHRMMO410,Other prescription (RX) hormone number four taken during past month,hormone
+hormone therapy,10,ESTLSTV10,Using any estrogen/progestin at time of last study visit,"estrogen, progestin"
+hormone therapy,10,HORMOTH10,Take hormones for other reasons,hormone
+hormone therapy,10,DONTKNO10,Don't know/remember why take hormones,hormone
+hormone therapy,10,HORMDAY10,Last took hormones day,hormone
+hormone therapy,10,DNTKNOW10,Don't know why stopped hormones,hormone
+hormone therapy,10,STOPOTH10,Stopped hormones other reason,hormone
+hormone therapy,10,NOREASO10,Stopped hormones no reason given,hormone
+hormone therapy,10,NEWSRPT10,Stopped hormones news/media reports,hormone
+hormone therapy,10,SOYYSNO10,Soy protein/phytoestrogen powders/pills,estrogen
+hormone therapy,10,HRMDAY10,Hormone measures day,hormone
+hormone therapy,10,FSH10,Follicle-stimulating hormone (mIU/mL),hormone
+hormone therapy,10,SHBG10,Sex hormone-binding globulin (nM),hormone
+hormone therapy,10,TSH10,Thyroid-stimulating hormone (uIU/mL),hormone
+surgery,10,HYSTERE10,Hysterectomy since last visit,hysterectomy
+surgery,10,HYSTDAY10,Day of hysterectomy,hysterectomy
+surgery,10,OOPHORE10,Ovaries removed since last visit,ovaries removed
+surgery,10,ONEOVAR10,One or both ovaries removed,ovaries removed
+surgery,10,BOTHOVR10,Final menstrual period (FMP): Both ovaries removed since last visit,ovaries removed
+sleep,10,SLEEP110,Over-the-counter sleep medication number one,sleep
+sleep,10,SLEPTW110,Over-the-counter sleep medication number one taken at least two times per week f,sleep
+sleep,10,SLEEP210,Over-the-counter sleep medication number two,sleep
+sleep,10,SLEPTW210,Over-the-counter sleep medication number two taken at least two times per week f,sleep
+sleep,10,RESTLES10,Sleep was restless past week,sleep
+sleep,10,TRBLSLE10,Trouble falling asleep past two weeks,"sleep, falling asleep"
+sleep,10,SLEEPQL10,Sleep quality overall past month,sleep
+anxiety,10,NERVS110,Nervous condition medication number one,nervous
+anxiety,10,NERVTW110,Nervous condition medication number one taken at least two times per week for th,nervous
+anxiety,10,NERVS210,Nervous condition medication number two,nervous
+anxiety,10,NERVTW210,Nervous condition medication number two taken at least two times per week for th,nervous
+anxiety,10,FEARFUL10,Felt fearful past week,fearful
+anxiety,10,NERV4WK10,Very nervous last month,nervous
+anxiety,10,IRRITAB10,Irritability past two weeks,irritab
+anxiety,10,BOTIRRT10,Bothered by irritability,irritab
+anxiety,10,NRVOUS10,Tense/nervous past two weeks,"nervous, tense"
+anxiety,10,BOTNERV10,Bothered by tenseness,tense
+anxiety,10,HARTRAC10,Heart pounding/racing past two weeks,heart pound
+anxiety,10,FEARFULA10,Feeling fearful past two weeks,fearful
+anxiety,10,IRRIPAN10,Irritable this week,irritab
+anxiety,10,NERVPAN10,Nervous this week,nervous
+depression,10,DEPRESS10,Felt depressed past week,depress
+vasomotor,10,HOTFLAS10,Hot flashes past two weeks,hot flash
+vasomotor,10,NUMHOTF10,Hot flashes/flushes times per day,hot flash
+vasomotor,10,BOTHOTF10,Bothered by hot flashes,hot flash
+vasomotor,10,COLDSWE10,Cold sweats past two weeks,cold sweat
+vasomotor,10,NUMCLDS10,Cold sweats times per day,cold sweat
+vasomotor,10,BOTCLDS10,Bothered by cold sweats,cold sweat
+vasomotor,10,NITESWE10,Night sweats past two weeks,night sweat
+vasomotor,10,NUMNITS10,Night sweats times per night,night sweat
+vasomotor,10,BOTNITS10,Bothered by night sweats,night sweat
+covariates,10,PSITECA10,Primary site of cancer,site
+covariates,10,SITESPE10,Other site of cancer-specify,site
+covariates,10,PROFDEG10,Professional degree of health care provider (HCP),degree
+covariates,10,SPECIFY10,Professional degree - Other specify,degree
+covariates,10,SMOKERE10,Smoked regularly since last visit,smok
+covariates,10,AVCIGDA10,Average cigarettes/day since last visit,cigarette
+covariates,10,HHMEMSM10,Household members who smoke,smok
+covariates,10,HOMEXPD10,Days exposed to smoke in home past week,smok
+covariates,10,HOMEXPH10,Hours exposed to smoke in home past week,smok
+covariates,10,HOW_HAR10,How hard to pay for basics,"pay for, basics"
+covariates,10,BCRACE10,Because of race,race
+covariates,10,BCETHN10,Because of ethnicity,ethnic
+covariates,10,BMI10,Body mass index,body mass
+covariates,10,RACE,Race/Ethnicity,"race, ethnic"
