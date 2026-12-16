@@ -1,6 +1,6 @@
 # Analysis plan: hormones, sleep, anxiety and memory across the menopausal transition
 
-Written on 2026-12-13, before any model was fitted. All paths are relative to `final_project/`. Variable names are those in `docs/variable_map.csv` and `data/derived/swan_long.parquet`. Quality-control results are in `docs/qc_report.md`.
+Written on 2026-12-13, before any model was fitted. **Section 15 (added 2026-12-15) narrows the research question and replaces sections 1 to 14 where they differ; notebooks 05 to 08 follow section 15.** All paths are relative to `final_project/`. Variable names are those in `docs/variable_map.csv` and `data/derived/swan_long.parquet`. Quality-control results are in `docs/qc_report.md`.
 
 Abbreviations: SWAN, Study of Women's Health Across the Nation; EBMT, East Boston Memory Test; SDMT, Symbol Digit Modalities Test; E2, estradiol; FSH, follicle-stimulating hormone; HT, hormone therapy; CES-D, Center for Epidemiologic Studies Depression scale; VMS, vasomotor symptoms; BSO, bilateral salpingo-oophorectomy; LLD, lower limit of detection; FDR, false discovery rate; BLUP, best linear unbiased predictor; MAR, missing at random.
 
@@ -48,8 +48,8 @@ All are time-varying, measured at the same visit as the cognitive test.
 |---|---|---|
 | E2 | `E2AVE` | natural log |
 | FSH | `FSH` | natural log |
-| Sleep difficulty | mean of `TRBLSLE`, `WAKEUP`, `WAKEARL` (each 1 = not in the past 2 weeks to 5 = 5 or more times a week) | requires all 3 items; [REF NEEDED: sleep difficulty score from SWAN symptom items] |
-| Anxiety | `ANX4_SUM` (sum of `IRRITAB`, `NRVOUS`, `HARTRAC`, `FEARFULA`; range 4 to 20) | provisional; [REF NEEDED: SWAN anxiety symptom score] |
+| Sleep difficulty | mean of `TRBLSLE`, `WAKEUP`, `WAKEARL` (each 1 = not in the past 2 weeks to 5 = 5 or more times a week) | requires all 3 items; items documented in `visit06_Codebook-PI.pdf` p54; the score is this project's choice |
+| Anxiety | `ANX4_SUM` (sum of `IRRITAB`, `NRVOUS`, `HARTRAC`, `FEARFULA`; range 4 to 20) | provisional; items documented in `visit06_Codebook-PI.pdf` p53; the codebooks give no anxiety score, so this one is this project's choice |
 
 - Each predictor is split into two parts:
   - a between-woman part: her mean over her analysed visits;
@@ -61,7 +61,7 @@ All are time-varying, measured at the same visit as the cognitive test.
 ## 5. Confounders and covariates
 
 - Confounders, both time-varying:
-  - depressive symptoms: `CESD_TOTAL` (provisional; [REF NEEDED: CES-D scoring]);
+  - depressive symptoms: `CESD_TOTAL` (provisional; items in `visit06_Codebook-PI.pdf` p30; the codebook says only that scores can be created from the items, p8, so the scoring is this project's choice);
   - VMS: the larger of `HOTFLAS` and `NITESWE`, grouped as none (1), 1 to 5 days (2), 6 or more days (3 to 5) in the past 2 weeks.
 - CES-D overlap: the CES-D includes restless sleep (`RESTLES`) and feeling fearful (`FEARFUL`), which overlap with the sleep and anxiety predictors. A version of `CESD_TOTAL` without these two items is used as a sensitivity check.
 - Every main model is also fitted without CES-D and VMS, as the brief asks.
@@ -151,12 +151,12 @@ Values below the LLD cannot be handled. Their coding in the ICPSR files is unkno
 
 These expectations are written before any model is fitted. Each one needs a citation before the results are written up.
 
-- Higher E2 (within and between woman): better memory. [REF NEEDED: estradiol and verbal memory in midlife women]
-- Higher FSH: worse memory. [REF NEEDED: FSH and cognition across the menopausal transition]
-- More sleep difficulty: worse memory. [REF NEEDED: sleep disturbance and memory in midlife women]
-- More anxiety: worse memory. [REF NEEDED: anxiety symptoms and cognitive performance in perimenopause]
+- Higher E2 (within and between woman): better memory. [REF NEEDED: estradiol and verbal memory in midlife women; candidates in `docs/references.md`, section 5]
+- Higher FSH: worse memory. [REF NEEDED: FSH and cognition across the menopausal transition; candidates in `docs/references.md`, section 5]
+- More sleep difficulty: worse memory. [REF NEEDED: sleep disturbance and memory in midlife women; candidates in `docs/references.md`, section 5]
+- More anxiety: worse memory. [REF NEEDED: anxiety symptoms and cognitive performance in perimenopause; candidates in `docs/references.md`, section 5]
 - Practice: higher scores at later occasions, with the largest gain between the first and second test.
-- Stage: smaller practice gains in late peri than in pre. [REF NEEDED: practice effects by menopause stage]
+- Stage: smaller practice gains in late peri than in pre. [REF NEEDED: practice effects by menopause stage; candidates in `docs/references.md`, section 5]
 - Interactions:
   - the negative association of low E2 or high FSH with memory is stronger when sleep difficulty or anxiety is higher;
   - sleep difficulty and anxiety together are worse than either alone;
@@ -178,3 +178,40 @@ These expectations are written before any model is fitted. Each one needs a cita
 - The 20% cut-off for the most affected group and the 3-occasion minimum for slopes are choices made by this project.
 - Adding language of testing as a covariate is a choice made by this project.
 - The analysis treats E2 values in the files as measured values. How below-LLD results were stored is unknown.
+
+## 15. Amendment 1 (2026-12-15): focused research question
+
+This amendment narrows the project to one question. Sections 1 to 14 above are kept as written; where they differ, this section applies to notebooks 05 to 08.
+
+**Research question:** Among women in perimenopause, are hormone levels, sleep trouble, and anxiety linked to how well they remember a short story after a delay?
+
+**Hypothesis:** During perimenopause, women will recall fewer details after a delay at visits when they report more trouble sleeping or more anxiety. We also expect lower estradiol and higher follicle-stimulating hormone (FSH) to be linked to lower recall scores.
+
+**Disclosure.** Before this section was written, one trial fit of a model close to the main model was run on 2026-12-15 to check the sample size and whether the model converges. Its estimates were seen. The rules below were not changed in response to them, but they were not written blind to them either.
+
+### 15.1 What changes
+
+- **Outcome:** EBMT delayed recall total (`TOTIDE2`) only. Immediate recall (`TOTIDE1`) is a secondary outcome in a sensitivity analysis (S12). SDMT and Digits Backward are not modelled.
+- **Sample:** perimenopausal visits only (`STATUS` 4 early peri or 3 late peri at the visit), with the exclusions in section 2: HT since the last visit, women ever surgical (`STATUS` 1 or 8), E2 duplicate-assay flag. A visit enters the main sample only when every model value is present (complete cases), so all main models use the same visits.
+- **Predictors** (section 4): log E2, log FSH, sleep difficulty (mean of `TRBLSLE`, `WAKEUP`, `WAKEARL`), anxiety (`ANX4_SUM`). Each is split into two parts: change from her usual level (the visit value minus her average over her visits in the main sample) and her usual level (her average minus the average of all women). The first tests "at visits when"; the second tests "women who usually". The flag for disagreeing duplicate E2 measurements sets only E2 to missing, because it concerns only E2.
+- **Effect size:** coefficients are reported in the predictor's units, per 1 SD of each part (for change from her usual level, the SD across visits; for her usual level, the SD across women), and for hormones per doubling.
+- **Random effects:** random intercept and random slope for time; if that fit fails, does not converge or warns that an estimate is at the edge of its allowed range, random intercept only (as in section 6).
+- **Model sequence:** as section 6, models 1 to 4; model 4 is the main model.
+- **Decision rule:** a hypothesis part is supported when the main model's 95% CI excludes 0 in the expected direction; opposite direction when it excludes 0 with the other sign; otherwise not supported. Benjamini-Hochberg q-values are also reported across the 8 predictor terms.
+  - H1a: sleep difficulty, change from her usual level, negative.
+  - H1b: anxiety, change from her usual level, negative.
+  - H2a: E2, both parts, positive.
+  - H2b: FSH, both parts, negative.
+  - Usual level of sleep difficulty and of anxiety: secondary.
+- **Interactions:** the 5 two-way products of the "change from her usual level" parts from section 7 (E2 × sleep, FSH × sleep, E2 × anxiety, FSH × anxiety, sleep × anxiety), one at a time, one BH family of 5. Stage interactions become exploratory: early vs late peri (E1) and perimenopause vs pre and post (E2, using all cognitive visits in a natural stage).
+- **Sensitivity analyses** (notebook 07): S1 no CES-D and VMS; S2 CES-D without `RESTLES` and `FEARFUL`; S3 E2 only; S4 FSH only; S5 hormone draw within 90 days of the test; S6 women who ever used HT removed; S7 visit as a category; S8 adjusted for late vs early peri; S9 `SLEEPQL` in place of sleep difficulty; S10 predictors from the previous visit; S11 adjusted for immediate recall; S12 immediate recall as outcome; S13 the other choice of random effects; S14 binomial model of ideas recalled out of 12 (generalized estimating equations assuming independence, with standard errors clustered by woman), for the ceiling at 12.
+- **Not done in this amendment:** the susceptibility analysis (section 9), the completer–dropout comparison (section 10; notebook 05 compares included and left-out eligible visits instead) and multiple imputation.
+
+### 15.2 Notebooks and outputs
+
+- `notebooks/05_analytic_sample.ipynb`: model variables, sample flow, `data/derived/peri_model.parquet`, Table 1, included vs left-out visits, figures 9 and 10.
+- `notebooks/06_mixed_models.ipynb`: choice of random effects, model sequence, main effects, hypothesis table, collinearity, residual checks, interactions, figures 11 and 12.
+- `notebooks/07_sensitivity_analyses.ipynb`: S0 to S14, exploratory E1 and E2, figure 13.
+- `notebooks/08_results_summary.ipynb`: writes `docs/results_summary.md` from the tables only.
+- Tables: `results/tables/peri_*.csv`, `model_*.csv`, `sens_*.csv`, `fig09_*.csv`, `fig10_*.csv`. Aggregate values only; counts under 10 women shown as `<10`.
+- Figures are kept in the notebooks' saved outputs, not as separate image files. All code is in the notebooks. The folders `analysis/` and `results/figures/` named in section 13 are therefore not used and were removed on 2026-12-16.

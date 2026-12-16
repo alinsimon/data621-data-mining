@@ -1,0 +1,6 @@
+interaction,term,coef_per_sd_x_sd,ci_low,ci_high,p,warnings,q_bh
+Estradiol (log) x Sleep difficulty (within woman),LOG_E2_W_x_SLEEP_DIFF_W,0.0138,-0.0354,0.0631,0.5818,none,0.7273
+FSH (log) x Sleep difficulty (within woman),LOG_FSH_W_x_SLEEP_DIFF_W,-0.0258,-0.0761,0.0244,0.3134,none,0.7273
+Estradiol (log) x Anxiety (within woman),LOG_E2_W_x_ANXIETY_W,0.0191,-0.0335,0.0717,0.476,none,0.7273
+FSH (log) x Anxiety (within woman),LOG_FSH_W_x_ANXIETY_W,0.0,-0.0523,0.0523,0.9991,none,0.9991
+Sleep difficulty x Anxiety (within woman),SLEEP_DIFF_W_x_ANXIETY_W,0.0403,-0.005,0.0855,0.0815,none,0.4076

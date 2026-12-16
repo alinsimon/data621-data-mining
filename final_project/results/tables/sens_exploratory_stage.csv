@@ -1,0 +1,17 @@
+analysis,predictor,group,coef_per_sd,ci_low_per_sd,ci_high_per_sd,p_product_term,joint_wald_chi2,joint_df,joint_p,n_visits,n_women,warnings
+E1 late vs early peri,Estradiol (log),early peri,-0.0371,-0.1192,0.0451,,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,Estradiol (log),late peri,-0.0131,-0.1673,0.1411,0.791,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,FSH (log),early peri,-0.0327,-0.1246,0.0591,,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,FSH (log),late peri,-0.0148,-0.1956,0.1661,0.8576,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,Sleep difficulty,early peri,-0.0183,-0.0826,0.0461,,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,Sleep difficulty,late peri,-0.0201,-0.1246,0.0844,0.9768,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,Anxiety,early peri,0.003,-0.0591,0.065,,1.059,4,0.9007,3113,1417,none
+E1 late vs early peri,Anxiety,late peri,0.07,-0.047,0.1871,0.3298,1.059,4,0.9007,3113,1417,none
+E2 peri vs pre and post,Estradiol (log),pre and post,0.0306,-0.0488,0.1099,,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,Estradiol (log),perimenopause,-0.0171,-0.0786,0.0444,0.3605,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,FSH (log),pre and post,0.0458,-0.0592,0.1508,,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,FSH (log),perimenopause,-0.0295,-0.0992,0.0401,0.2278,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,Sleep difficulty,pre and post,-0.0099,-0.0487,0.0288,,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,Sleep difficulty,perimenopause,-0.0228,-0.0685,0.023,0.6812,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,Anxiety,pre and post,0.0007,-0.0387,0.04,,2.6744,4,0.6137,7248,2161,none
+E2 peri vs pre and post,Anxiety,perimenopause,0.0334,-0.0128,0.0795,0.2942,2.6744,4,0.6137,7248,2161,none

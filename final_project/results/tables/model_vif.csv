@@ -1,0 +1,31 @@
+term,vif
+YEARS_SINCE_COG1,30.93
+COG_OCCASION,23.8
+"C(RACE, Treatment(4))[T.5]",4.44
+C(LANGCOG)[T.2.0],4.39
+FIRST_TEST,3.68
+LOG_FSH_W,2.51
+LOG_E2_W,1.92
+ANXIETY_B,1.8
+CESD_TOTAL,1.8
+LOG_FSH_B,1.71
+"C(RACE, Treatment(4))[T.3]",1.6
+"C(RACE, Treatment(4))[T.2]",1.57
+LOG_E2_B,1.57
+"C(DEGREE_SCR, Treatment(3))[T.5.0]",1.54
+C(LANGCOG)[T.3.0],1.51
+"C(VMS, Treatment('none'))[T.6+ days]",1.49
+C(LANGCOG)[T.4.0],1.48
+"C(DEGREE_SCR, Treatment(3))[T.4.0]",1.46
+BMI_C,1.41
+SLEEP_DIFF_B,1.35
+"C(RACE, Treatment(4))[T.1]",1.34
+"C(DEGREE_SCR, Treatment(3))[T.1.0]",1.31
+"C(DEGREE_SCR, Treatment(3))[T.2.0]",1.31
+"C(VMS, Treatment('none'))[T.1-5 days]",1.24
+"C(HOW_HARD_SCR, Treatment(3))[T.1.0]",1.21
+"C(HOW_HARD_SCR, Treatment(3))[T.2.0]",1.21
+AGE_COG1_C,1.19
+C(SMOKERE)[T.2.0],1.13
+ANXIETY_W,1.1
+SLEEP_DIFF_W,1.08

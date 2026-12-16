@@ -1,0 +1,6 @@
+variable,visits,mean,sd_all_visits,sd_between_women,sd_within_women
+Estradiol (log pg/mL),3113,3.727,1.006,0.84,0.777
+FSH (log mIU/mL),3113,3.479,0.992,0.837,0.725
+Sleep difficulty (1-5),3113,2.218,1.053,0.997,0.535
+Anxiety (4-20),3113,6.249,2.303,2.22,1.145
+EBMT delayed recall (0-12),3113,10.128,1.816,1.627,1.194

@@ -1,0 +1,8 @@
+step,rule,woman_visits,women,visits_removed
+1,Visits with a delayed recall score,10425,2665,
+2,... early or late perimenopause at the visit,3733,1658,6692.0
+3,... no HT use since the last visit,3733,1658,0.0
+4,... woman never had surgical menopause,3619,1588,114.0
+5,... estradiol and FSH present,3275,1481,344.0
+6,... sleep difficulty and anxiety present,3183,1451,92.0
+7,... all covariates and confounders present (main sample),3113,1417,70.0
