@@ -1,0 +1,42 @@
+characteristic,value
+Women,1417
+"Age at the visit, years",49.8 (2.5)
+"BMI, kg/m2",28.9 (7.4)
+"Estradiol, pg/mL","36.1 [21.6, 96.3]"
+"FSH, mIU/mL","25.9 [13.1, 65.4]"
+Sleep difficulty score (1 to 5),2.21 (1.06)
+Anxiety score (4 to 20),6.2 (2.3)
+CES-D total (0 to 60),8.5 (8.4)
+EBMT immediate recall (0 to 12),10.14 (1.82)
+EBMT delayed recall (0 to 12),10.00 (1.87)
+Race/ethnicity,
+  Black/African American,371 (26.2%)
+  Chinese/Chinese American,142 (10.0%)
+  Japanese/Japanese American,164 (11.6%)
+  Caucasian/White Non-Hispanic,679 (47.9%)
+  Hispanic,61 (4.3%)
+Education (at entry),
+  Less than high school,63 (4.4%)
+  High school graduate,222 (15.7%)
+  Some college/technical school,434 (30.6%)
+  College graduate,329 (23.2%)
+  Post graduate education,369 (26.0%)
+Paying for basics (at entry),
+  Very hard,106 (7.5%)
+  Somewhat hard,413 (29.1%)
+  Not very hard at all,898 (63.4%)
+Language of cognitive testing,
+  English,1267 (89.4%)
+  Spanish,52 (3.7%)
+  Cantonese,38 (2.7%)
+  Japanese,60 (4.2%)
+Smoked regularly since last visit,
+  No,1221 (86.2%)
+  Yes,196 (13.8%)
+Menopause stage,
+  Early peri,1123 (79.3%)
+  Late peri,294 (20.7%)
+"Hot flashes or night sweats, past 2 weeks",
+  none,669 (47.2%)
+  1-5 days,484 (34.2%)
+  6+ days,264 (18.6%)

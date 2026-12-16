@@ -1,6 +1,6 @@
 # Quality-control report: SWAN long file
 
-Written by step 9 of `notebooks/03_data_preparation.ipynb` on 2026-12-13 from `data/derived/swan_long.parquet` (made in step 8 of the same notebook). Every number below is read from a table saved in `results/tables/qc_*.csv`. Counts of 1 to 9 women, and statistics based on fewer than 10 women, are shown as `<10`.
+Written by step 9 of `notebooks/03_data_preparation.ipynb` on 2026-12-16 from `data/derived/swan_long.parquet` (made in step 8 of the same notebook). Every number below is read from a table saved in `results/tables/qc_*.csv`. Counts of 1 to 9 women, and statistics based on fewer than 10 women, are shown as `<10`.
 
 Abbreviations: QC, quality control; SWAN, Study of Women's Health Across the Nation; EBMT, East Boston Memory Test; SDMT, Symbol Digit Modalities Test; E2, estradiol; FSH, follicle-stimulating hormone; T, testosterone; SHBG, sex hormone-binding globulin; DHEAS, dehydroepiandrosterone sulfate; LLD, lower limit of detection; BSO, bilateral salpingo-oophorectomy; HT, hormone therapy; CES-D, Center for Epidemiologic Studies Depression scale; CV, coefficient of variation.
 
@@ -277,7 +277,7 @@ Percent missing among women attending each visit. 100.0 means the item was not a
 | 9 | 2469 | 17.7 | 7.7 | 18.3 | 17.0 | 17.0 | 17.0 | 2.6 | 2.6 | <10 | 15.8 | 2.5 | 22.8 | 8.5 |
 | 10 | 2245 | 7.1 | 7.4 | 7.5 | 7.5 | 7.6 | 7.6 | 2.0 | 2.0 | <10 | 13.3 | 1.8 | 12.4 | 7.7 |
 
-`CESD_TOTAL` and `ANX4_SUM` are provisional scores built by this project (see step 8 of `notebooks/03_data_preparation.ipynb`). [REF NEEDED: CES-D scoring] [REF NEEDED: SWAN anxiety symptom score]
+`CESD_TOTAL` and `ANX4_SUM` are provisional scores built by this project (see step 8 of `notebooks/03_data_preparation.ipynb`). Neither score is defined in the SWAN codebooks: the CES-D documentation says only that scores can be created from the items (`visit06_Codebook-PI.pdf` p8), and no anxiety score is given.
 
 | score | visit | n | mean | sd | p25 | median | p75 |
 |---|---|---|---|---|---|---|---|

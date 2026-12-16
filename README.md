@@ -106,11 +106,11 @@ Run the notebook from the first cell through the last cell. Export the completed
 
 ## Final project: Memory during perimenopause
 
-**Research question:** What factors are linked to more trouble with memory during perimenopause?
+**Research question:** Among women in perimenopause, are hormone levels, sleep trouble, and anxiety linked to how well they remember a short story after a delay?
 
-**Hypothesis:** We expect lower memory test scores to go with lower estradiol, higher follicle-stimulating hormone (FSH), more trouble sleeping, and more anxiety.
+**Hypothesis:** During perimenopause, women will recall fewer details after a delay at visits when they report more trouble sleeping or more anxiety. We also expect lower estradiol and higher follicle-stimulating hormone (FSH) to be linked to lower recall scores.
 
-We use data from the Study of Women's Health Across the Nation (SWAN) to see how memory scores change over time and how those changes differ from woman to woman. We also check whether the link between hormone levels and memory is stronger when women have more trouble sleeping or report more anxiety. The study can show links, but it cannot tell us what caused the memory problems.
+We use data from the Study of Women's Health Across the Nation (SWAN). At each perimenopausal visit with a memory test, we compare a woman's story recall with her hormone levels, sleep trouble and anxiety at that visit, both against her own usual level and against other women. We also check whether the link between hormone levels and memory is stronger when women have more trouble sleeping or report more anxiety. The study can show links, but it cannot tell us what causes changes in memory. The findings are in `docs/results_summary.md`.
 
 Everything for the project is in `final_project/`, and the paths below are relative to that folder. The Python environment (`.venv`) and `requirements.txt` stay at the repository root and are shared with the homework.
 
@@ -128,7 +128,7 @@ We first tried a script that downloaded the files automatically. ICPSR's Cloudfl
 2. Create a free ICPSR account and sign in.
 3. For each study listed in `notebooks/01_data_acquisition.ipynb`, open its page, choose **Download > Stata** and accept the Terms of Use. Put every zip, unchanged, into `final_project/data/raw/icpsr/zips/`.
 4. Run the first two notebooks:
-   - `notebooks/01_data_acquisition.ipynb`: checks the zips, extracts the data files and codebooks into `data/raw/swan/`, and writes `docs/data_manifest.md`.
+   - `notebooks/01_data_acquisition.ipynb`: checks the zips, extracts the data files and codebooks into `data/raw/swan/`, and writes `docs/data_manifest.md` and the reference list `docs/references.md` (data citations, documentation, software versions, and SWAN publications on memory and cognition to read).
    - [Data exploration notebook](./final_project/notebooks/02_data_exploration.ipynb): a plain-language project glossary, sample sizes, retention, missing-value codes and a search of variable labels.
 5. Run the [data preparation notebook](./final_project/notebooks/03_data_preparation.ipynb). It builds every file the analysis needs, in one place:
    - Steps 1 to 5: `data/derived/swan_wide.parquet` (one row per woman) and `data/derived/swan_long_repeated.parquet` (one row per woman per visit, every repeated variable), with summary tables `results/tables/prep_*.csv`.
@@ -136,13 +136,18 @@ We first tried a script that downloaded the files automatically. ICPSR's Cloudfl
    - Step 7: `docs/variable_map.csv`. Each row gives a concept, its variable stem, the visits that have it, its coding, the ICPSR codebook page that defines it, and the documentation pages behind the notes. Each cited page is checked for the quoted text. Concepts with no variable in the public-use files are listed as "not found".
    - Step 8: the analysis file `data/derived/swan_long.parquet` (one row per woman per visit, with the variables in the variable map, the testing occasion number `COG_OCCASION` and the other columns described in that step).
    - Step 9: quality-control tables `results/tables/qc_*.csv` and the report `docs/qc_report.md`, written from those tables.
-6. Run the [descriptive analysis notebook](./final_project/notebooks/04_descriptive_analysis.ipynb). It explains where the analysis data come from and draws 8 figures from `data/derived/swan_long.parquet`, with a caption and a summary table under each one. No pictures are stored in the repository. Set `SAVE_FILES = True` in its setup cell to also export them to `results/figures/` and `results/tables/`.
-7. Compare the checksums in your `docs/data_manifest.md` with the committed copy. Matching checksums mean your files are the same as everyone else's.
+6. Run the [descriptive analysis notebook](./final_project/notebooks/04_descriptive_analysis.ipynb). It explains where the analysis data come from and draws 8 figures from `data/derived/swan_long.parquet`, with a caption and a summary table under each one. The figures are kept in the notebook's saved outputs.
+7. Run the modeling notebooks in order. Each one reads what the one before it saved. The rules they follow are in section 15 of `docs/analysis_plan.md`.
+   - [05 Analytic sample](./final_project/notebooks/05_analytic_sample.ipynb): builds the predictors, selects the perimenopausal visits, saves `data/derived/peri_model.parquet` and writes the sample flow, Table 1 and figures 9 and 10.
+   - [06 Mixed models](./final_project/notebooks/06_mixed_models.ipynb): the main linear mixed models for delayed recall, the hypothesis tests, model checks and planned interactions (`results/tables/model_*.csv`, figures 11 and 12).
+   - [07 Sensitivity analyses](./final_project/notebooks/07_sensitivity_analyses.ipynb): refits the main model under 14 other choices, plus two exploratory stage comparisons (`results/tables/sens_*.csv`, figure 13).
+   - [08 Results summary](./final_project/notebooks/08_results_summary.ipynb): writes `docs/results_summary.md` from the saved tables only.
+8. Compare the checksums in your `docs/data_manifest.md` with the committed copy. Matching checksums mean your files are the same as everyone else's.
 
-The project has notebooks only, no separate scripts. Notebooks 02 and 03 each define the same reading and cleaning functions in their setup section (notebook 04 needs only the `<10` rule). If you change one of these functions, change it in each notebook.
+The project has notebooks only, no separate scripts. Notebooks 02 and 03 each define the same reading and cleaning functions in their setup section (notebooks 04 to 07 need only the `<10` rule, `suppress_small`). Notebooks 06 and 07 share the same model functions. If you change one of these functions, change it in each notebook that has it.
 
 ### Keeping data out of Git
 
-Shared files (notebooks, tables, figures, reports) may hold only counts and summary statistics, never rows for individual women. Counts under 10 women are shown as `<10`. Clear notebook outputs before committing. Before each commit, run [00_check_before_commit.ipynb](./final_project/notebooks/00_check_before_commit.ipynb) and then clear its outputs.
+Shared files (notebooks, tables, figures, reports) may hold only counts and summary statistics, never rows for individual women. Counts under 10 women are shown as `<10`. The project notebooks keep their saved outputs (tables, figures and captions of grouped results), so teammates can read the results without running them. Before each commit, run [00_check_before_commit.ipynb](./final_project/notebooks/00_check_before_commit.ipynb).
 
-It lists any data-format file, any file over 5 MB, any table file outside the folders for summary tables, and any notebook in `notebooks/` with saved outputs that Git would pick up.
+It flags any data-format file, any file over 5 MB, any table file outside the folders for summary tables, and any project notebook whose outputs include a table with a `SWANID` column (one row per woman). It also lists the summary tables and the notebooks with saved outputs, with the length of each notebook's longest table, to look over by hand before committing.

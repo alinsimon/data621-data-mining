@@ -1,0 +1,5 @@
+model,fixed_terms,ml_loglik,aic,marginal_r2,conditional_r2,warnings,lr_chi2_vs_previous,df,p_vs_previous,n_visits,n_women
+M1 time and practice,4,-6110.7459,12233.4919,0.0084,0.3649,none,,,,3113,1417
+M2 + covariates,20,-5950.276,11944.552,0.1335,0.3769,none,320.9399,16.0,0.0,3113,1417
+M3 + predictors,28,-5946.4127,11952.8255,0.1355,0.3774,none,7.7265,8.0,0.4606,3113,1417
+M4 + confounders (main),31,-5944.3198,11954.6396,0.1365,0.3786,none,4.1859,3.0,0.2421,3113,1417

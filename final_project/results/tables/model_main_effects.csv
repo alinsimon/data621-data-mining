@@ -1,0 +1,17 @@
+model,predictor,part,term,coef,se,ci_low,ci_high,p,q_bh,sd,coef_per_sd,ci_low_per_sd,ci_high_per_sd,coef_per_doubling
+M3 + predictors,Estradiol (log),within woman,LOG_E2_W,-0.0424,0.052,-0.1443,0.0594,0.4142,0.71,0.6947,-0.0295,-0.1002,0.0413,-0.0294
+M3 + predictors,Estradiol (log),between women,LOG_E2_B,0.0587,0.0596,-0.0581,0.1756,0.3244,0.71,0.8399,0.0493,-0.0488,0.1475,0.0407
+M3 + predictors,FSH (log),within woman,LOG_FSH_W,-0.0277,0.0648,-0.1548,0.0994,0.6692,0.71,0.6485,-0.018,-0.1004,0.0644,-0.0192
+M3 + predictors,FSH (log),between women,LOG_FSH_B,0.0933,0.0605,-0.0254,0.212,0.1234,0.4936,0.8374,0.0781,-0.0213,0.1775,0.0647
+M3 + predictors,Sleep difficulty,within woman,SLEEP_DIFF_W,-0.0319,0.0554,-0.1405,0.0766,0.5643,0.71,0.4784,-0.0153,-0.0672,0.0367,
+M3 + predictors,Sleep difficulty,between women,SLEEP_DIFF_B,-0.0157,0.0423,-0.0986,0.0672,0.71,0.71,0.9968,-0.0157,-0.0983,0.067,
+M3 + predictors,Anxiety,within woman,ANXIETY_W,0.0135,0.0257,-0.0368,0.0637,0.6,0.71,1.0234,0.0138,-0.0377,0.0652,
+M3 + predictors,Anxiety,between women,ANXIETY_B,-0.033,0.0193,-0.071,0.0049,0.0877,0.4936,2.2196,-0.0733,-0.1575,0.0108,
+M4 + confounders (main),Estradiol (log),within woman,LOG_E2_W,-0.0447,0.052,-0.1466,0.0571,0.3895,0.6182,0.6947,-0.0311,-0.1018,0.0397,-0.031
+M4 + confounders (main),Estradiol (log),between women,LOG_E2_B,0.0632,0.0598,-0.0539,0.1803,0.2901,0.6182,0.8399,0.0531,-0.0453,0.1515,0.0438
+M4 + confounders (main),FSH (log),within woman,LOG_FSH_W,-0.04,0.0654,-0.1681,0.0882,0.5409,0.6182,0.6485,-0.0259,-0.109,0.0572,-0.0277
+M4 + confounders (main),FSH (log),between women,LOG_FSH_B,0.0842,0.0609,-0.0352,0.2036,0.1667,0.6182,0.8374,0.0705,-0.0294,0.1705,0.0584
+M4 + confounders (main),Sleep difficulty,within woman,SLEEP_DIFF_W,-0.0358,0.0562,-0.1459,0.0743,0.5239,0.6182,0.4784,-0.0171,-0.0698,0.0355,
+M4 + confounders (main),Sleep difficulty,between women,SLEEP_DIFF_B,-0.0166,0.0434,-0.1016,0.0684,0.7021,0.7021,0.9968,-0.0165,-0.1013,0.0682,
+M4 + confounders (main),Anxiety,within woman,ANXIETY_W,0.0182,0.0268,-0.0344,0.0707,0.4983,0.6182,1.0234,0.0186,-0.0352,0.0723,
+M4 + confounders (main),Anxiety,between women,ANXIETY_B,-0.0295,0.022,-0.0727,0.0137,0.1811,0.6182,2.2196,-0.0654,-0.1613,0.0305,
