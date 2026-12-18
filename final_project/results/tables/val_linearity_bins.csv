@@ -1,0 +1,34 @@
+term,bin,n,x_mean,pr_mean,half
+"Estradiol (log), within woman",0,312,-1.233,0.0623,0.1815
+"Estradiol (log), within woman",1,311,-0.6737,-0.1115,0.2061
+"Estradiol (log), within woman",2,311,-0.3694,0.0293,0.1939
+"Estradiol (log), within woman",3,311,-0.1476,0.103,0.1972
+"Estradiol (log), within woman",4,699,-0.0025,0.083,0.1211
+"Estradiol (log), within woman",5,235,0.0862,-0.1817,0.2269
+"Estradiol (log), within woman",6,311,0.3149,-0.0439,0.1856
+"Estradiol (log), within woman",7,311,0.6862,-0.0495,0.1718
+"Estradiol (log), within woman",8,312,1.3627,-0.0797,0.1774
+"FSH (log), within woman",0,312,-1.2078,0.0958,0.17
+"FSH (log), within woman",1,311,-0.6289,-0.1293,0.1949
+"FSH (log), within woman",2,311,-0.3262,-0.002,0.1945
+"FSH (log), within woman",3,311,-0.1019,0.1058,0.1795
+"FSH (log), within woman",4,636,-0.0,0.0679,0.1284
+"FSH (log), within woman",5,298,0.1032,-0.0627,0.1942
+"FSH (log), within woman",6,311,0.3245,-0.0426,0.1844
+"FSH (log), within woman",7,311,0.6195,-0.0964,0.2017
+"FSH (log), within woman",8,312,1.222,-0.051,0.189
+"Sleep difficulty, within woman",0,312,-0.8558,0.1132,0.1915
+"Sleep difficulty, within woman",1,332,-0.4099,-0.0985,0.1796
+"Sleep difficulty, within woman",2,297,-0.215,-0.0994,0.1943
+"Sleep difficulty, within woman",3,1163,-0.0177,0.0571,0.0926
+"Sleep difficulty, within woman",4,76,0.0747,-0.3504,0.405
+"Sleep difficulty, within woman",5,316,0.1908,0.0043,0.1868
+"Sleep difficulty, within woman",6,309,0.4168,-0.2193,0.2073
+"Sleep difficulty, within woman",7,308,0.9506,0.1327,0.1861
+"Anxiety, within woman",0,406,-1.6304,-0.0041,0.1629
+"Anxiety, within woman",1,333,-0.6142,-0.1836,0.1858
+"Anxiety, within woman",2,243,-0.3144,-0.0831,0.2074
+"Anxiety, within woman",3,1226,-0.0086,0.1059,0.0905
+"Anxiety, within woman",4,330,0.3734,-0.0897,0.1851
+"Anxiety, within woman",5,300,0.8307,-0.121,0.1931
+"Anxiety, within woman",6,275,2.1128,0.0234,0.2232

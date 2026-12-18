@@ -1,0 +1,10 @@
+term,squared_coef,lr_chi2,df,p,p_holm
+"Estradiol (log), within woman",-0.0109,0.0792,1,0.7784,1.0
+"Estradiol (log), between women",0.0353,0.6354,1,0.4254,1.0
+"FSH (log), within woman",0.0231,0.2791,1,0.5973,1.0
+"FSH (log), between women",0.0099,0.0439,1,0.8341,1.0
+"Sleep difficulty, within woman",0.0449,0.4953,1,0.4816,1.0
+"Sleep difficulty, between women",-0.0284,0.6852,1,0.4078,1.0
+"Anxiety, within woman",0.0128,1.1512,1,0.2833,1.0
+"Anxiety, between women",-0.003,0.5891,1,0.4428,1.0
+All 8 squared terms together,,3.8136,8,0.8735,

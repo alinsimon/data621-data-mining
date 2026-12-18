@@ -1,0 +1,5 @@
+spec,max_vif_time_terms,max_vif_hypothesis_terms,aic_ml
+T0 main: years + first test + occasion,30.93,2.51,11954.64
+T1 drop occasion (years + first test),4.11,2.49,11961.21
+T2 drop years (first test + occasion),3.17,2.49,11956.81
+T3 first test only (plan's fallback),1.25,2.06,11963.23

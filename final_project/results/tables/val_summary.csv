@@ -1,0 +1,9 @@
+check,result
+V1 random intercepts normal,"skewness -0.68, excess kurtosis 0.98"
+V1 constant residual spread,"residual SD 0.52 to 1.68 across prediction groups; |residual| vs prediction slope -0.231, p = 5.23e-54"
+V2 straight lines adequate,smallest Holm-adjusted p for a squared term 1.000; all 8 together p = 0.874
+V3 time terms,largest change in a hypothesis estimate across 4 time specifications 0.048 ideas per SD
+V4 influential women,verdicts changed after removing the top 15 women: 0 of 8
+V5 bootstrap CIs,verdicts that differ between model and bootstrap CIs: 0 of 8; bootstrap SE / model SE 0.95 to 1.07
+V6 new women,"RMSE M2 1.709, M3 1.711, M4 1.712"
+V6 her last visit,"RMSE M2 1.612, M3 1.614, M4 1.613"

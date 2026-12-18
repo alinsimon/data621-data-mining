@@ -1,0 +1,10 @@
+measure,cutoff,max,women_over_cutoff
+Cook's distance,0.0028,0.019,69
+"DFBETAS: Estradiol (log), within woman",0.0531,0.1875,84
+"DFBETAS: Estradiol (log), between women",0.0531,0.2399,91
+"DFBETAS: FSH (log), within woman",0.0531,0.1627,84
+"DFBETAS: FSH (log), between women",0.0531,0.2046,89
+"DFBETAS: Sleep difficulty, within woman",0.0531,0.1985,86
+"DFBETAS: Sleep difficulty, between women",0.0531,0.2103,95
+"DFBETAS: Anxiety, within woman",0.0531,0.2198,75
+"DFBETAS: Anxiety, between women",0.0531,0.3619,76

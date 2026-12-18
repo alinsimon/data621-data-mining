@@ -1,0 +1,11 @@
+task,model,rmse,mae,mse_minus_m2,mse_minus_m2_ci_low,mse_minus_m2_ci_high
+"New women (10-fold by woman, 3113 visits)",M0 overall mean,1.818,1.4278,0.5208,0.3408,0.7009
+"New women (10-fold by woman, 3113 visits)",M1 time and practice,1.8081,1.4189,0.4808,0.3118,0.6497
+"New women (10-fold by woman, 3113 visits)",M2 + covariates,1.7091,1.3665,0.0,0.0,0.0
+"New women (10-fold by woman, 3113 visits)",M3 + predictors,1.7115,1.3682,0.0066,-0.0106,0.0239
+"New women (10-fold by woman, 3113 visits)",M4 + confounders (main),1.7121,1.3692,0.0098,-0.0095,0.029
+Her last visit (793 women),M0 her mean of other visits,1.8832,1.4014,0.9488,0.7132,1.1844
+Her last visit (793 women),M1 time and practice,1.6408,1.2917,0.0947,-0.0012,0.1906
+Her last visit (793 women),M2 + covariates,1.6117,1.2783,0.0,0.0,0.0
+Her last visit (793 women),M3 + predictors,1.6138,1.2821,0.0066,-0.0088,0.0221
+Her last visit (793 women),M4 + confounders (main),1.6127,1.2815,0.0034,-0.0129,0.0196

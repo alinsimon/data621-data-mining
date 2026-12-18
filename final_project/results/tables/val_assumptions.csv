@@ -1,0 +1,8 @@
+statistic,value
+blup_skewness,-0.6757
+blup_excess_kurtosis,0.9761
+blup_shapiro_p,0.0
+abs_resid_on_fitted_slope,-0.2313
+abs_resid_on_fitted_p,0.0
+resid_sd_min_group,0.5221
+resid_sd_max_group,1.6761

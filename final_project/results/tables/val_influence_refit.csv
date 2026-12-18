@@ -1,0 +1,9 @@
+predictor,coef_per_sd_all,ci_low_per_sd_all,ci_high_per_sd_all,coef_per_sd_without_top,ci_low_per_sd_without_top,ci_high_per_sd_without_top,verdict_all,verdict_without_top
+"Estradiol (log), within woman",-0.0311,-0.1018,0.0397,-0.0271,-0.0969,0.0427,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"Estradiol (log), between women",0.0531,-0.0453,0.1515,0.0549,-0.0406,0.1505,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"FSH (log), within woman",-0.0259,-0.109,0.0572,-0.0173,-0.0993,0.0646,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"FSH (log), between women",0.0705,-0.0294,0.1705,0.0845,-0.012,0.1811,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"Sleep difficulty, within woman",-0.0171,-0.0698,0.0355,-0.018,-0.0706,0.0345,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"Sleep difficulty, between women",-0.0165,-0.1013,0.0682,0.0003,-0.0816,0.0822,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"Anxiety, within woman",0.0186,-0.0352,0.0723,0.0193,-0.0343,0.073,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
+"Anxiety, between women",-0.0654,-0.1613,0.0305,-0.0572,-0.1506,0.0362,Not supported (95% CI includes 0),Not supported (95% CI includes 0)
